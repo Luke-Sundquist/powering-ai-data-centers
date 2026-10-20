@@ -13,9 +13,9 @@ This is a simplified graph model. Connectivity alone does not guarantee that a r
 | Name | IU Email | IU GitHub Username | Role |
 | --- | --- | --- | --- |
 | Patrick Taylor | patrtayl@iu.edu | patrtayl | Project Manager (PM): coordinate the team, timeline, and submission |
-| Shiva Saravanan | shisara@iu.edu | TBD | TBD: add a one-line responsibility |
-| Tunak Nayak | tunayak@iu.edu | TBD | TBD: add a one-line responsibility |
-| Luke Sundquist | lsundqui@iu.edu | TBD | TBD: add a one-line responsibility |
+| Shiva Saravanan | shisara@iu.edu | shisara | TBD: add a one-line responsibility |
+| Tunak Nayak | tunayak@iu.edu | tunayak | TBD: add a one-line responsibility |
+| Luke Sundquist | lsundqui@iu.edu | lsundqui | TBD: add a one-line responsibility |
 | Fifth member: TBD | TBD | TBD | TBD |
 
 Replace each TBD after the team confirms the information.
