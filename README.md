@@ -16,7 +16,7 @@ This is a simplified graph model. Connectivity alone does not guarantee that a r
 | Shiva Saravanan | shisara@iu.edu | shisara | TBD: add a one-line responsibility |
 | Tunak Nayak | tunayak@iu.edu | tunayak | TBD: add a one-line responsibility |
 | Luke Sundquist | lsundqui@iu.edu | lsundqui | TBD: add a one-line responsibility |
-| Fifth member: TBD | TBD | TBD | TBD |
+| Ethan Deatrick:  | ethdeatr@iu.edu | ethdeatr | TBD: add a one-line responsibility |
 
 Replace each TBD after the team confirms the information.
 
