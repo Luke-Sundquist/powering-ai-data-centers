@@ -15,7 +15,7 @@ This is a simplified graph model. Connectivity alone does not guarantee that a r
 | Patrick Taylor | patrtayl@iu.edu | patrtayl | Project Manager (PM): coordinate the team, timeline, and submission |
 | Shiva Saravanan | shisara@iu.edu | shisara | TBD: add a one-line responsibility |
 | Tunak Nayak | tunayak@iu.edu | tunayak | TBD: add a one-line responsibility |
-| Luke Sundquist | lsundqui@iu.edu | lsundqui | TBD: add a one-line responsibility |
+| Luke Sundquist | lsundqui@iu.edu | lsundqui | Visual Designer: Create visual tools to go along with our data |
 | Ethan Deatrick:  | ethdeatr@iu.edu | ethdeatr | TBD: add a one-line responsibility |
 
 Replace each TBD after the team confirms the information.
