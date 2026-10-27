@@ -37,8 +37,8 @@ The course project description identifies these starting sources:
 
 - Department of Energy / Lawrence Berkeley National Laboratory transmission-line data: [CSV download](https://data.openei.org/files/8742/ferc_eia_transmission_lines_public.csv).
 - [EIA Form 860](https://www.eia.gov/electricity/data/eia860/) for power-plant information.
-- U.S. Census Bureau population data: **TBD — select the dataset and geographic scope**.
-- Data-center locations: **TBD — select a public source or justify hypothetical sites**.
+- U.S. Census Bureau population data: [ACS 2020–2024 5-year estimates, table B01003 (Total Population)](https://data.census.gov/table/ACSDT5Y2024.B01003?g=040XX00US18$1400000) for all census tracts in Indiana. Tract center coordinates come from the [2024 Census Gazetteer tract file for Indiana](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2024.html) ([`2024_gaz_tracts_18.txt`](data/2024_gaz_tracts_18.txt)). 
+- Data-center locations: [IM3 Open Source Data Center Atlas (v2026.02.09)](https://doi.org/10.57931/3017294) from Pacific Northwest National Laboratory, built from OpenStreetMap and filtered to Indiana ([interactive map](https://immm-sfa.github.io/datacenter-atlas/)). File: [`im3_open_source_data_center_atlas_v2026.02.09.csv`](data/im3_open_source_data_center_atlas_v2026.02.09.csv). 
 - Small generated graphs for correctness tests and controlled benchmarks.
 
 **Access and preparation status:** TBD — verify downloads, fields, data quality, and any access requirements. Document how records become graph vertices and edges, how construction costs are assigned, and how duplicate or missing records are handled. Historical line costs will require assumptions before they can be used as estimates for new connections.
