@@ -16,7 +16,7 @@ This is a simplified graph model. Connectivity alone does not guarantee that a r
 | Shiva Saravanan | shisara@iu.edu | shisara | TBD: Implements Kruskal's/Prim's algorithms and BFS/DFS traversal for connectivity checks |
 | Tunak Nayak | tunayak@iu.edu | tunayak | TBD: add a one-line responsibility |
 | Luke Sundquist | lsundqui@iu.edu | lsundqui | Visual Designer: Create visual tools to go along with our data |
-| Ethan Deatrick:  | ethdeatr@iu.edu | ethdeatr | TBD: add a one-line responsibility |
+| Ethan Deatrick:  | ethdeatr@iu.edu | ethdeatr | Testing and evaluation |
 
 Replace each TBD after the team confirms the information.
 
