@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from src.dfs_bridge import find_bridges, is_two_edge_connected
 
-def make_graph(edges, vertcies=()):
+def make_graph(edges, vertices=()):
     graph = {v: [] for v in vertices}
     for u, v, w in edges:
         graph.setdefault(u, []).append((v, w))
@@ -40,3 +40,4 @@ def test_disconnected_graph():
     g = make_graph([("A", "B", 1), ("C", "D", 1), ("D", "E", 1), ("E", "C", 1)])
     assert as_set(find_bridges(g)) == {frozenset(("A", "B"))}
     assert not is_two_edge_connected(g)
+
