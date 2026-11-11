@@ -1,0 +1,6354 @@
+{
+  "nodes": {
+    "plant_990": {
+      "type": "power_plant",
+      "name": "Harding Street",
+      "latitude": 39.711319,
+      "longitude": -86.196867
+    },
+    "plant_991": {
+      "type": "power_plant",
+      "name": "Eagle Valley (IN)",
+      "latitude": 39.48517,
+      "longitude": -86.4183
+    },
+    "plant_992": {
+      "type": "power_plant",
+      "name": "CC Perry K",
+      "latitude": 39.7631,
+      "longitude": -86.1667
+    },
+    "plant_7948": {
+      "type": "power_plant",
+      "name": "Lawrence County Station",
+      "latitude": 38.8003,
+      "longitude": -86.4511
+    },
+    "plant_50647": {
+      "type": "power_plant",
+      "name": "Covanta Indianapolis Energy",
+      "latitude": 39.734456,
+      "longitude": -86.189075
+    },
+    "plant_54731": {
+      "type": "power_plant",
+      "name": "Hendricks Regional Health",
+      "latitude": 39.761513,
+      "longitude": -86.501588
+    },
+    "plant_54925": {
+      "type": "power_plant",
+      "name": "Twin Bridges LFGTE",
+      "latitude": 39.744983,
+      "longitude": -86.494658
+    },
+    "plant_55148": {
+      "type": "power_plant",
+      "name": "Worthington Generation LLC",
+      "latitude": 39.0708,
+      "longitude": -87.0128
+    },
+    "plant_58043": {
+      "type": "power_plant",
+      "name": "Lilly Technical Center",
+      "latitude": 39.7475,
+      "longitude": -86.183056
+    },
+    "plant_58391": {
+      "type": "power_plant",
+      "name": "IND Community Solar Farm 1st Phase",
+      "latitude": 39.695209,
+      "longitude": -86.315525
+    },
+    "plant_58552": {
+      "type": "power_plant",
+      "name": "Indy Solar I, LLC",
+      "latitude": 39.662778,
+      "longitude": -85.985556
+    },
+    "plant_58553": {
+      "type": "power_plant",
+      "name": "Indy Solar III, LLC",
+      "latitude": 39.659444,
+      "longitude": -86.259722
+    },
+    "plant_58556": {
+      "type": "power_plant",
+      "name": "Indy Solar II, LLC",
+      "latitude": 39.662778,
+      "longitude": -85.985556
+    },
+    "plant_58615": {
+      "type": "power_plant",
+      "name": "Indianapolis Motor Speedway Solar PV",
+      "latitude": 39.79,
+      "longitude": -86.233611
+    },
+    "plant_58770": {
+      "type": "power_plant",
+      "name": "Maywood Photovoltaic Project",
+      "latitude": 39.743889,
+      "longitude": -86.218056
+    },
+    "plant_58942": {
+      "type": "power_plant",
+      "name": "Rockville Solar I LLC",
+      "latitude": 39.763056,
+      "longitude": -86.301111
+    },
+    "plant_58953": {
+      "type": "power_plant",
+      "name": "Rockville Solar II, LLC",
+      "latitude": 39.766944,
+      "longitude": -86.3
+    },
+    "plant_59172": {
+      "type": "power_plant",
+      "name": "Belmont",
+      "latitude": 39.72,
+      "longitude": -86.193056
+    },
+    "plant_59424": {
+      "type": "power_plant",
+      "name": "IND Solar Farm (Phase IIA)",
+      "latitude": 39.694722,
+      "longitude": -86.321667
+    },
+    "plant_59823": {
+      "type": "power_plant",
+      "name": "INDY III",
+      "latitude": 39.722966,
+      "longitude": -86.314473
+    },
+    "plant_59834": {
+      "type": "power_plant",
+      "name": "Indy Grocers",
+      "latitude": 39.737936,
+      "longitude": -86.237732
+    },
+    "plant_59982": {
+      "type": "power_plant",
+      "name": "Scotland Solar RES",
+      "latitude": 38.9099,
+      "longitude": -86.9473
+    },
+    "plant_59985": {
+      "type": "power_plant",
+      "name": "Ellettsville Solar RES",
+      "latitude": 39.25482,
+      "longitude": -86.656796
+    },
+    "plant_59987": {
+      "type": "power_plant",
+      "name": "Spring Mill Solar RES",
+      "latitude": 38.709545,
+      "longitude": -86.469676
+    },
+    "plant_59989": {
+      "type": "power_plant",
+      "name": "Jackson Co. Solar RES",
+      "latitude": 38.881719,
+      "longitude": -86.032969
+    },
+    "plant_59990": {
+      "type": "power_plant",
+      "name": "Johnson Co. Solar RES",
+      "latitude": 39.518026,
+      "longitude": -86.068353
+    },
+    "plant_60239": {
+      "type": "power_plant",
+      "name": "Pastime Farm, LLC",
+      "latitude": 39.52086,
+      "longitude": -87.18155
+    },
+    "plant_60435": {
+      "type": "power_plant",
+      "name": "Crane Solar Facility",
+      "latitude": 38.8164,
+      "longitude": -86.8842
+    },
+    "plant_61266": {
+      "type": "power_plant",
+      "name": "Orme Park Water Treatment Plant",
+      "latitude": 39.61952,
+      "longitude": -86.20709
+    },
+    "plant_61267": {
+      "type": "power_plant",
+      "name": "Hurricane Creek Lift Station",
+      "latitude": 39.5879,
+      "longitude": -86.1858
+    },
+    "plant_61885": {
+      "type": "power_plant",
+      "name": "Staunton",
+      "latitude": 39.45746,
+      "longitude": -87.20824
+    },
+    "plant_63324": {
+      "type": "power_plant",
+      "name": "Camp Atterbury Microgrid Hybrid",
+      "latitude": 39.3617,
+      "longitude": -86.025
+    },
+    "plant_63921": {
+      "type": "power_plant",
+      "name": "POET Biorefining - Shelbyville",
+      "latitude": 39.56,
+      "longitude": -85.822
+    },
+    "plant_64207": {
+      "type": "power_plant",
+      "name": "Crane Battery Energy Storage System",
+      "latitude": 38.813511,
+      "longitude": -86.886417
+    },
+    "plant_65069": {
+      "type": "power_plant",
+      "name": "Linton",
+      "latitude": 39.04355,
+      "longitude": -87.136191
+    },
+    "plant_66131": {
+      "type": "power_plant",
+      "name": "Peony Solar 1",
+      "latitude": 38.935677,
+      "longitude": -87.141761
+    },
+    "plant_67060": {
+      "type": "power_plant",
+      "name": "C&B Graham Energy, LLC",
+      "latitude": 39.81968,
+      "longitude": -86.45848
+    },
+    "datacenter_203432103": {
+      "type": "data_center",
+      "name": "IU Data Center",
+      "latitude": 39.17441904078126,
+      "longitude": -86.50070264503239
+    },
+    "community_18105000100": {
+      "type": "community",
+      "name": "Census Tract 1; Monroe County; Indiana",
+      "population": 4074,
+      "latitude": 39.1672522,
+      "longitude": -86.5330518
+    },
+    "community_18105000201": {
+      "type": "community",
+      "name": "Census Tract 2.01; Monroe County; Indiana",
+      "population": 4258,
+      "latitude": 39.1790308,
+      "longitude": -86.5158924
+    },
+    "community_18105000202": {
+      "type": "community",
+      "name": "Census Tract 2.02; Monroe County; Indiana",
+      "population": 8012,
+      "latitude": 39.168433,
+      "longitude": -86.5169024
+    },
+    "community_18105000301": {
+      "type": "community",
+      "name": "Census Tract 3.01; Monroe County; Indiana",
+      "population": 3571,
+      "latitude": 39.1564108,
+      "longitude": -86.5303251
+    },
+    "community_18105000302": {
+      "type": "community",
+      "name": "Census Tract 3.02; Monroe County; Indiana",
+      "population": 3172,
+      "latitude": 39.1573907,
+      "longitude": -86.5155416
+    },
+    "community_18105000401": {
+      "type": "community",
+      "name": "Census Tract 4.01; Monroe County; Indiana",
+      "population": 4123,
+      "latitude": 39.1588594,
+      "longitude": -86.5572079
+    },
+    "community_18105000402": {
+      "type": "community",
+      "name": "Census Tract 4.02; Monroe County; Indiana",
+      "population": 5539,
+      "latitude": 39.1462686,
+      "longitude": -86.5560077
+    },
+    "community_18105000501": {
+      "type": "community",
+      "name": "Census Tract 5.01; Monroe County; Indiana",
+      "population": 5006,
+      "latitude": 39.1511757,
+      "longitude": -86.5920174
+    },
+    "community_18105000502": {
+      "type": "community",
+      "name": "Census Tract 5.02; Monroe County; Indiana",
+      "population": 3567,
+      "latitude": 39.1301669,
+      "longitude": -86.5891178
+    },
+    "community_18105000601": {
+      "type": "community",
+      "name": "Census Tract 6.01; Monroe County; Indiana",
+      "population": 3907,
+      "latitude": 39.1711877,
+      "longitude": -86.5497407
+    },
+    "community_18105000602": {
+      "type": "community",
+      "name": "Census Tract 6.02; Monroe County; Indiana",
+      "population": 2911,
+      "latitude": 39.181555,
+      "longitude": -86.544201
+    },
+    "community_18105000700": {
+      "type": "community",
+      "name": "Census Tract 7; Monroe County; Indiana",
+      "population": 3055,
+      "latitude": 39.226939,
+      "longitude": -86.5271531
+    },
+    "community_18105000801": {
+      "type": "community",
+      "name": "Census Tract 8.01; Monroe County; Indiana",
+      "population": 2710,
+      "latitude": 39.2039626,
+      "longitude": -86.5425293
+    },
+    "community_18105000802": {
+      "type": "community",
+      "name": "Census Tract 8.02; Monroe County; Indiana",
+      "population": 3241,
+      "latitude": 39.1936812,
+      "longitude": -86.4901874
+    },
+    "community_18105000901": {
+      "type": "community",
+      "name": "Census Tract 9.01; Monroe County; Indiana",
+      "population": 2788,
+      "latitude": 39.1601037,
+      "longitude": -86.503474
+    },
+    "community_18105000903": {
+      "type": "community",
+      "name": "Census Tract 9.03; Monroe County; Indiana",
+      "population": 4630,
+      "latitude": 39.171938,
+      "longitude": -86.4772602
+    },
+    "community_18105000904": {
+      "type": "community",
+      "name": "Census Tract 9.04; Monroe County; Indiana",
+      "population": 5389,
+      "latitude": 39.1574924,
+      "longitude": -86.4795843
+    },
+    "community_18105001001": {
+      "type": "community",
+      "name": "Census Tract 10.01; Monroe County; Indiana",
+      "population": 5658,
+      "latitude": 39.1431149,
+      "longitude": -86.4986164
+    },
+    "community_18105001002": {
+      "type": "community",
+      "name": "Census Tract 10.02; Monroe County; Indiana",
+      "population": 7036,
+      "latitude": 39.1303386,
+      "longitude": -86.4873658
+    },
+    "community_18105001101": {
+      "type": "community",
+      "name": "Census Tract 11.01; Monroe County; Indiana",
+      "population": 5699,
+      "latitude": 39.1427634,
+      "longitude": -86.5297171
+    },
+    "community_18105001102": {
+      "type": "community",
+      "name": "Census Tract 11.02; Monroe County; Indiana",
+      "population": 4295,
+      "latitude": 39.1291136,
+      "longitude": -86.5498244
+    },
+    "community_18105001103": {
+      "type": "community",
+      "name": "Census Tract 11.03; Monroe County; Indiana",
+      "population": 3002,
+      "latitude": 39.1023804,
+      "longitude": -86.5538221
+    },
+    "community_18105001200": {
+      "type": "community",
+      "name": "Census Tract 12; Monroe County; Indiana",
+      "population": 6085,
+      "latitude": 39.07592,
+      "longitude": -86.6515398
+    },
+    "community_18105001301": {
+      "type": "community",
+      "name": "Census Tract 13.01; Monroe County; Indiana",
+      "population": 5873,
+      "latitude": 39.2592202,
+      "longitude": -86.629867
+    },
+    "community_18105001303": {
+      "type": "community",
+      "name": "Census Tract 13.03; Monroe County; Indiana",
+      "population": 5842,
+      "latitude": 39.23585,
+      "longitude": -86.6005506
+    },
+    "community_18105001304": {
+      "type": "community",
+      "name": "Census Tract 13.04; Monroe County; Indiana",
+      "population": 4201,
+      "latitude": 39.2291911,
+      "longitude": -86.6387407
+    },
+    "community_18105001305": {
+      "type": "community",
+      "name": "Census Tract 13.05; Monroe County; Indiana",
+      "population": 2262,
+      "latitude": 39.2056449,
+      "longitude": -86.5922778
+    },
+    "community_18105001401": {
+      "type": "community",
+      "name": "Census Tract 14.01; Monroe County; Indiana",
+      "population": 1798,
+      "latitude": 39.3010536,
+      "longitude": -86.5055921
+    },
+    "community_18105001403": {
+      "type": "community",
+      "name": "Census Tract 14.03; Monroe County; Indiana",
+      "population": 3007,
+      "latitude": 39.1932244,
+      "longitude": -86.3959711
+    },
+    "community_18105001404": {
+      "type": "community",
+      "name": "Census Tract 14.04; Monroe County; Indiana",
+      "population": 1903,
+      "latitude": 39.2825476,
+      "longitude": -86.4226581
+    },
+    "community_18105001501": {
+      "type": "community",
+      "name": "Census Tract 15.01; Monroe County; Indiana",
+      "population": 5758,
+      "latitude": 39.0751137,
+      "longitude": -86.5020595
+    },
+    "community_18105001502": {
+      "type": "community",
+      "name": "Census Tract 15.02; Monroe County; Indiana",
+      "population": 2792,
+      "latitude": 39.0158663,
+      "longitude": -86.542135
+    },
+    "community_18105001600": {
+      "type": "community",
+      "name": "Census Tract 16; Monroe County; Indiana",
+      "population": 5801,
+      "latitude": 39.1772033,
+      "longitude": -86.5292269
+    },
+    "endpoint_1": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_1",
+      "latitude": 39.775725,
+      "longitude": -86.238586
+    },
+    "endpoint_2": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_2",
+      "latitude": 39.784122,
+      "longitude": -86.304546
+    },
+    "endpoint_3": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_3",
+      "latitude": 39.714011,
+      "longitude": -86.052372
+    },
+    "endpoint_4": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_4",
+      "latitude": 39.679155,
+      "longitude": -86.071124
+    },
+    "endpoint_5": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_5",
+      "latitude": 39.74276,
+      "longitude": -86.171526
+    },
+    "endpoint_6": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_6",
+      "latitude": 39.749123,
+      "longitude": -86.165986
+    },
+    "endpoint_7": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_7",
+      "latitude": 39.710939,
+      "longitude": -86.190646
+    },
+    "endpoint_8": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_8",
+      "latitude": 39.743729,
+      "longitude": -86.180036
+    },
+    "endpoint_9": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_9",
+      "latitude": 39.750004,
+      "longitude": -86.205498
+    },
+    "endpoint_10": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_10",
+      "latitude": 38.628248,
+      "longitude": -86.915181
+    },
+    "endpoint_11": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_11",
+      "latitude": 38.804506,
+      "longitude": -87.245247
+    },
+    "endpoint_12": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_12",
+      "latitude": 39.810934,
+      "longitude": -86.224804
+    },
+    "endpoint_13": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_13",
+      "latitude": 38.713611,
+      "longitude": -85.932308
+    },
+    "endpoint_14": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_14",
+      "latitude": 38.264318,
+      "longitude": -85.839837
+    },
+    "endpoint_15": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_15",
+      "latitude": 39.710817,
+      "longitude": -86.194217
+    },
+    "endpoint_16": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_16",
+      "latitude": 39.671654,
+      "longitude": -86.19414
+    },
+    "endpoint_17": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_17",
+      "latitude": 39.728183,
+      "longitude": -86.048681
+    },
+    "endpoint_18": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_18",
+      "latitude": 38.795398,
+      "longitude": -87.250195
+    },
+    "endpoint_19": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_19",
+      "latitude": 39.709014,
+      "longitude": -86.628314
+    },
+    "endpoint_20": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_20",
+      "latitude": 38.59364,
+      "longitude": -86.225253
+    },
+    "endpoint_21": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_21",
+      "latitude": 38.869699,
+      "longitude": -86.506014
+    },
+    "endpoint_22": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_22",
+      "latitude": 38.527368,
+      "longitude": -87.249448
+    },
+    "endpoint_23": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_23",
+      "latitude": 39.692469,
+      "longitude": -86.323766
+    },
+    "endpoint_24": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_24",
+      "latitude": 39.173842,
+      "longitude": -85.870312
+    },
+    "endpoint_25": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_25",
+      "latitude": 39.210515,
+      "longitude": -85.612613
+    },
+    "endpoint_26": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_26",
+      "latitude": 39.855886,
+      "longitude": -86.228073
+    },
+    "endpoint_27": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_27",
+      "latitude": 39.711743,
+      "longitude": -86.196276
+    },
+    "endpoint_28": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_28",
+      "latitude": 39.762696,
+      "longitude": -86.17121
+    },
+    "endpoint_29": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_29",
+      "latitude": 38.90775,
+      "longitude": -87.227174
+    },
+    "endpoint_30": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_30",
+      "latitude": 39.083455,
+      "longitude": -84.8601
+    },
+    "endpoint_31": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_31",
+      "latitude": 39.72508,
+      "longitude": -86.194992
+    },
+    "endpoint_32": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_32",
+      "latitude": 39.509497,
+      "longitude": -86.065236
+    },
+    "endpoint_33": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_33",
+      "latitude": 39.75415,
+      "longitude": -86.108321
+    },
+    "endpoint_34": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_34",
+      "latitude": 39.244536,
+      "longitude": -85.868035
+    },
+    "endpoint_35": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_35",
+      "latitude": 39.065674,
+      "longitude": -87.511566
+    },
+    "endpoint_36": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_36",
+      "latitude": 39.071939,
+      "longitude": -87.013237
+    },
+    "endpoint_37": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_37",
+      "latitude": 39.610853,
+      "longitude": -86.294377
+    },
+    "endpoint_38": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_38",
+      "latitude": 39.482259,
+      "longitude": -86.420787
+    },
+    "endpoint_39": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_39",
+      "latitude": 39.668653,
+      "longitude": -86.303536
+    },
+    "endpoint_40": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_40",
+      "latitude": 38.972162,
+      "longitude": -85.865164
+    },
+    "endpoint_41": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_41",
+      "latitude": 38.96461,
+      "longitude": -85.638336
+    },
+    "endpoint_42": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_42",
+      "latitude": 39.714139,
+      "longitude": -86.192678
+    },
+    "endpoint_43": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_43",
+      "latitude": 39.539437,
+      "longitude": -86.269029
+    },
+    "endpoint_44": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_44",
+      "latitude": 39.481235,
+      "longitude": -86.417898
+    },
+    "endpoint_45": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_45",
+      "latitude": 39.35175,
+      "longitude": -86.742299
+    },
+    "endpoint_46": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_46",
+      "latitude": 39.47652,
+      "longitude": -87.143592
+    },
+    "endpoint_47": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_47",
+      "latitude": 39.600475,
+      "longitude": -86.213793
+    },
+    "endpoint_48": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_48",
+      "latitude": 38.870846,
+      "longitude": -86.510055
+    },
+    "endpoint_49": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_49",
+      "latitude": 38.893186,
+      "longitude": -86.413814
+    },
+    "endpoint_50": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_50",
+      "latitude": 39.165449,
+      "longitude": -85.959773
+    },
+    "endpoint_51": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_51",
+      "latitude": 39.810061,
+      "longitude": -86.188667
+    },
+    "endpoint_52": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_52",
+      "latitude": 39.296237,
+      "longitude": -86.52024
+    },
+    "endpoint_53": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_53",
+      "latitude": 38.972211,
+      "longitude": -85.880405
+    },
+    "endpoint_54": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_54",
+      "latitude": 39.491712,
+      "longitude": -85.725457
+    },
+    "endpoint_55": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_55",
+      "latitude": 39.791437,
+      "longitude": -86.167908
+    },
+    "endpoint_56": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_56",
+      "latitude": 39.768641,
+      "longitude": -86.050512
+    },
+    "endpoint_57": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_57",
+      "latitude": 39.781421,
+      "longitude": -86.144085
+    },
+    "endpoint_58": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_58",
+      "latitude": 39.804213,
+      "longitude": -86.089916
+    },
+    "endpoint_59": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_59",
+      "latitude": 38.918749,
+      "longitude": -86.642272
+    },
+    "endpoint_60": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_60",
+      "latitude": 39.093619,
+      "longitude": -86.545055
+    },
+    "endpoint_61": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_61",
+      "latitude": 39.148513,
+      "longitude": -86.539346
+    },
+    "endpoint_62": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_62",
+      "latitude": 39.011893,
+      "longitude": -85.845054
+    },
+    "endpoint_63": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_63",
+      "latitude": 38.689609,
+      "longitude": -86.450464
+    },
+    "endpoint_64": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_64",
+      "latitude": 39.172728,
+      "longitude": -86.573802
+    },
+    "endpoint_65": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_65",
+      "latitude": 39.660924,
+      "longitude": -86.383821
+    },
+    "endpoint_66": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_66",
+      "latitude": 39.671253,
+      "longitude": -86.348264
+    },
+    "endpoint_67": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_67",
+      "latitude": 39.78088,
+      "longitude": -86.228684
+    },
+    "endpoint_68": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_68",
+      "latitude": 39.20608,
+      "longitude": -86.572544
+    },
+    "endpoint_69": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_69",
+      "latitude": 39.172868,
+      "longitude": -86.574578
+    },
+    "endpoint_70": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_70",
+      "latitude": 39.118337,
+      "longitude": -86.572586
+    },
+    "endpoint_71": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_71",
+      "latitude": 39.680487,
+      "longitude": -86.003454
+    },
+    "endpoint_72": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_72",
+      "latitude": 39.877989,
+      "longitude": -86.483119
+    },
+    "endpoint_73": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_73",
+      "latitude": 39.014251,
+      "longitude": -86.544678
+    },
+    "endpoint_74": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_74",
+      "latitude": 39.723439,
+      "longitude": -86.325601
+    },
+    "endpoint_75": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_75",
+      "latitude": 39.793782,
+      "longitude": -86.302459
+    },
+    "endpoint_76": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_76",
+      "latitude": 39.620086,
+      "longitude": -86.58437
+    },
+    "endpoint_77": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_77",
+      "latitude": 39.091832,
+      "longitude": -86.999346
+    },
+    "endpoint_78": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_78",
+      "latitude": 39.603632,
+      "longitude": -86.172333
+    },
+    "endpoint_79": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_79",
+      "latitude": 39.867928,
+      "longitude": -85.970894
+    },
+    "endpoint_80": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_80",
+      "latitude": 38.374527,
+      "longitude": -87.763776
+    },
+    "endpoint_81": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_81",
+      "latitude": 39.74871,
+      "longitude": -86.314125
+    },
+    "endpoint_82": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_82",
+      "latitude": 39.736246,
+      "longitude": -86.211028
+    },
+    "endpoint_83": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_83",
+      "latitude": 39.677492,
+      "longitude": -86.071387
+    },
+    "endpoint_84": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_84",
+      "latitude": 39.6814,
+      "longitude": -86.005928
+    },
+    "endpoint_85": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_85",
+      "latitude": 39.700094,
+      "longitude": -86.186323
+    },
+    "endpoint_86": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_86",
+      "latitude": 39.481315,
+      "longitude": -86.420453
+    },
+    "endpoint_87": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_87",
+      "latitude": 39.485021,
+      "longitude": -86.042739
+    },
+    "endpoint_88": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_88",
+      "latitude": 38.974874,
+      "longitude": -85.87199
+    },
+    "endpoint_89": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_89",
+      "latitude": 38.966863,
+      "longitude": -85.918112
+    },
+    "endpoint_90": {
+      "type": "transmission_endpoint",
+      "name": "endpoint_90",
+      "latitude": 38.807535,
+      "longitude": -86.921862
+    }
+  },
+  "graph": {
+    "plant_990": [
+      [
+        "endpoint_27",
+        69126.48
+      ],
+      [
+        "endpoint_15",
+        233451.62
+      ],
+      [
+        "endpoint_42",
+        476147.94
+      ]
+    ],
+    "plant_991": [
+      [
+        "endpoint_38",
+        387723.24
+      ],
+      [
+        "endpoint_44",
+        438910.07
+      ],
+      [
+        "endpoint_86",
+        466784.32
+      ]
+    ],
+    "plant_992": [
+      [
+        "endpoint_28",
+        388102.28
+      ],
+      [
+        "endpoint_6",
+        1555369.52
+      ],
+      [
+        "endpoint_5",
+        2299025.29
+      ]
+    ],
+    "plant_7948": [
+      [
+        "endpoint_21",
+        9064921.91
+      ],
+      [
+        "endpoint_48",
+        9359979.38
+      ],
+      [
+        "endpoint_49",
+        10821437.96
+      ]
+    ],
+    "plant_50647": [
+      [
+        "endpoint_31",
+        1158868.22
+      ],
+      [
+        "endpoint_8",
+        1288615.47
+      ],
+      [
+        "endpoint_5",
+        1761875.18
+      ]
+    ],
+    "plant_54731": [
+      [
+        "endpoint_19",
+        12308653.52
+      ],
+      [
+        "endpoint_72",
+        13047236.94
+      ],
+      [
+        "endpoint_65",
+        15052696.63
+      ]
+    ],
+    "plant_54925": [
+      [
+        "endpoint_19",
+        12109786.6
+      ],
+      [
+        "endpoint_65",
+        13314456.04
+      ],
+      [
+        "endpoint_74",
+        14653359.54
+      ]
+    ],
+    "plant_55148": [
+      [
+        "endpoint_36",
+        132150.16
+      ],
+      [
+        "endpoint_77",
+        2611106.39
+      ],
+      [
+        "endpoint_29",
+        25922771.67
+      ]
+    ],
+    "plant_58043": [
+      [
+        "endpoint_8",
+        492436.09
+      ],
+      [
+        "endpoint_5",
+        1117840.54
+      ],
+      [
+        "endpoint_6",
+        1470488.74
+      ]
+    ],
+    "plant_58391": [
+      [
+        "endpoint_23",
+        768116.83
+      ],
+      [
+        "endpoint_39",
+        3126049.08
+      ],
+      [
+        "endpoint_74",
+        3255215.94
+      ]
+    ],
+    "plant_58552": [
+      [
+        "endpoint_71",
+        2494826.38
+      ],
+      [
+        "endpoint_84",
+        2706993.31
+      ],
+      [
+        "endpoint_83",
+        7526292.43
+      ]
+    ],
+    "plant_58553": [
+      [
+        "endpoint_39",
+        3887666.96
+      ],
+      [
+        "endpoint_16",
+        5775409.56
+      ],
+      [
+        "endpoint_37",
+        6164417.93
+      ]
+    ],
+    "plant_58556": [
+      [
+        "endpoint_71",
+        2494826.38
+      ],
+      [
+        "endpoint_84",
+        2706993.31
+      ],
+      [
+        "endpoint_83",
+        7526292.43
+      ]
+    ],
+    "plant_58615": [
+      [
+        "endpoint_67",
+        1098013.8
+      ],
+      [
+        "endpoint_1",
+        1643249.59
+      ],
+      [
+        "endpoint_12",
+        2446324.23
+      ]
+    ],
+    "plant_58770": [
+      [
+        "endpoint_82",
+        1040851.15
+      ],
+      [
+        "endpoint_9",
+        1270850.26
+      ],
+      [
+        "endpoint_31",
+        2874693.32
+      ]
+    ],
+    "plant_58942": [
+      [
+        "endpoint_81",
+        1944814.21
+      ],
+      [
+        "endpoint_2",
+        2360755.79
+      ],
+      [
+        "endpoint_75",
+        3418516.74
+      ]
+    ],
+    "plant_58953": [
+      [
+        "endpoint_2",
+        1949214.83
+      ],
+      [
+        "endpoint_81",
+        2359820.39
+      ],
+      [
+        "endpoint_75",
+        2991638.27
+      ]
+    ],
+    "plant_59172": [
+      [
+        "endpoint_31",
+        588637.55
+      ],
+      [
+        "endpoint_42",
+        652514.94
+      ],
+      [
+        "endpoint_27",
+        958556.16
+      ]
+    ],
+    "plant_59424": [
+      [
+        "endpoint_23",
+        308245.09
+      ],
+      [
+        "endpoint_74",
+        3210868.41
+      ],
+      [
+        "endpoint_39",
+        3287870.69
+      ]
+    ],
+    "plant_59823": [
+      [
+        "endpoint_74",
+        953169.45
+      ],
+      [
+        "endpoint_81",
+        2862756.85
+      ],
+      [
+        "endpoint_23",
+        3483044.19
+      ]
+    ],
+    "plant_59834": [
+      [
+        "endpoint_82",
+        2291107.39
+      ],
+      [
+        "endpoint_9",
+        3065298.8
+      ],
+      [
+        "endpoint_31",
+        3924496.78
+      ]
+    ],
+    "plant_59982": [
+      [
+        "endpoint_90",
+        11593620.4
+      ],
+      [
+        "endpoint_36",
+        18897615.48
+      ],
+      [
+        "endpoint_77",
+        20723821.72
+      ]
+    ],
+    "plant_59985": [
+      [
+        "endpoint_68",
+        9057272.96
+      ],
+      [
+        "endpoint_69",
+        11541824.97
+      ],
+      [
+        "endpoint_64",
+        11595230.1
+      ]
+    ],
+    "plant_59987": [
+      [
+        "endpoint_63",
+        2773763.31
+      ],
+      [
+        "endpoint_21",
+        18084662.51
+      ],
+      [
+        "endpoint_48",
+        18274091.72
+      ]
+    ],
+    "plant_59989": [
+      [
+        "endpoint_89",
+        13724357.69
+      ],
+      [
+        "endpoint_53",
+        16595761.17
+      ],
+      [
+        "endpoint_88",
+        17355176.86
+      ]
+    ],
+    "plant_59990": [
+      [
+        "endpoint_32",
+        985354.68
+      ],
+      [
+        "endpoint_87",
+        4277673.39
+      ],
+      [
+        "endpoint_78",
+        13040909.18
+      ]
+    ],
+    "plant_60239": [
+      [
+        "endpoint_46",
+        5908974.58
+      ],
+      [
+        "endpoint_45",
+        42149539.19
+      ],
+      [
+        "endpoint_77",
+        50215464.68
+      ]
+    ],
+    "plant_60435": [
+      [
+        "endpoint_90",
+        3408818.39
+      ],
+      [
+        "endpoint_10",
+        21093478.03
+      ],
+      [
+        "endpoint_59",
+        23837389.0
+      ]
+    ],
+    "plant_61266": [
+      [
+        "endpoint_47",
+        2194174.77
+      ],
+      [
+        "endpoint_78",
+        3462068.27
+      ],
+      [
+        "endpoint_16",
+        5902121.81
+      ]
+    ],
+    "plant_61267": [
+      [
+        "endpoint_78",
+        2095606.32
+      ],
+      [
+        "endpoint_47",
+        2776378.29
+      ],
+      [
+        "endpoint_43",
+        8941005.67
+      ]
+    ],
+    "plant_61885": [
+      [
+        "endpoint_46",
+        5940410.2
+      ],
+      [
+        "endpoint_45",
+        41722824.85
+      ],
+      [
+        "endpoint_77",
+        44454807.18
+      ]
+    ],
+    "plant_63324": [
+      [
+        "endpoint_87",
+        13797063.22
+      ],
+      [
+        "endpoint_32",
+        16793621.84
+      ],
+      [
+        "endpoint_34",
+        18765281.94
+      ]
+    ],
+    "plant_63921": [
+      [
+        "endpoint_54",
+        11234879.81
+      ],
+      [
+        "endpoint_71",
+        20519382.4
+      ],
+      [
+        "endpoint_87",
+        20687795.85
+      ]
+    ],
+    "plant_64207": [
+      [
+        "endpoint_90",
+        3142220.6
+      ],
+      [
+        "endpoint_10",
+        20750894.94
+      ],
+      [
+        "endpoint_59",
+        24160538.23
+      ]
+    ],
+    "plant_65069": [
+      [
+        "endpoint_36",
+        11075730.27
+      ],
+      [
+        "endpoint_77",
+        12976744.79
+      ],
+      [
+        "endpoint_29",
+        17025741.96
+      ]
+    ],
+    "plant_66131": [
+      [
+        "endpoint_29",
+        8015104.25
+      ],
+      [
+        "endpoint_11",
+        17117352.05
+      ],
+      [
+        "endpoint_18",
+        18205579.52
+      ]
+    ],
+    "plant_67060": [
+      [
+        "endpoint_72",
+        6816317.34
+      ],
+      [
+        "endpoint_75",
+        13635016.36
+      ],
+      [
+        "endpoint_2",
+        13731647.41
+      ]
+    ],
+    "datacenter_203432103": [
+      [
+        "endpoint_61",
+        4404353.31
+      ],
+      [
+        "endpoint_64",
+        6304137.33
+      ],
+      [
+        "endpoint_69",
+        6370554.07
+      ]
+    ],
+    "community_18105000100": [
+      [
+        "endpoint_61",
+        2153216.36
+      ],
+      [
+        "endpoint_64",
+        3565316.75
+      ],
+      [
+        "endpoint_69",
+        3633887.56
+      ]
+    ],
+    "community_18105000201": [
+      [
+        "endpoint_61",
+        3950184.76
+      ],
+      [
+        "endpoint_64",
+        5040735.38
+      ],
+      [
+        "endpoint_69",
+        5104866.93
+      ]
+    ],
+    "community_18105000202": [
+      [
+        "endpoint_61",
+        2941236.24
+      ],
+      [
+        "endpoint_64",
+        4928280.11
+      ],
+      [
+        "endpoint_69",
+        4996372.86
+      ]
+    ],
+    "community_18105000301": [
+      [
+        "endpoint_61",
+        1173152.39
+      ],
+      [
+        "endpoint_64",
+        4164334.04
+      ],
+      [
+        "endpoint_69",
+        4231357.94
+      ]
+    ],
+    "community_18105000302": [
+      [
+        "endpoint_61",
+        2277635.71
+      ],
+      [
+        "endpoint_64",
+        5304422.21
+      ],
+      [
+        "endpoint_69",
+        5372775.75
+      ]
+    ],
+    "community_18105000401": [
+      [
+        "endpoint_61",
+        1922421.73
+      ],
+      [
+        "endpoint_64",
+        2103512.92
+      ],
+      [
+        "endpoint_69",
+        2160766.01
+      ]
+    ],
+    "community_18105000402": [
+      [
+        "endpoint_61",
+        1458324.55
+      ],
+      [
+        "endpoint_64",
+        3318143.03
+      ],
+      [
+        "endpoint_69",
+        3363285.18
+      ]
+    ],
+    "community_18105000501": [
+      [
+        "endpoint_69",
+        2842323.38
+      ],
+      [
+        "endpoint_64",
+        2865242.64
+      ],
+      [
+        "endpoint_70",
+        4017742.69
+      ]
+    ],
+    "community_18105000502": [
+      [
+        "endpoint_70",
+        1940113.83
+      ],
+      [
+        "endpoint_61",
+        4752620.3
+      ],
+      [
+        "endpoint_69",
+        4910885.3
+      ]
+    ],
+    "community_18105000601": [
+      [
+        "endpoint_64",
+        2081246.41
+      ],
+      [
+        "endpoint_69",
+        2149216.31
+      ],
+      [
+        "endpoint_61",
+        2675859.84
+      ]
+    ],
+    "community_18105000602": [
+      [
+        "endpoint_64",
+        2733817.43
+      ],
+      [
+        "endpoint_69",
+        2790921.91
+      ],
+      [
+        "endpoint_68",
+        3660980.22
+      ]
+    ],
+    "community_18105000700": [
+      [
+        "endpoint_68",
+        4546535.99
+      ],
+      [
+        "endpoint_64",
+        7245339.88
+      ],
+      [
+        "endpoint_69",
+        7269768.59
+      ]
+    ],
+    "community_18105000801": [
+      [
+        "endpoint_68",
+        2596873.91
+      ],
+      [
+        "endpoint_64",
+        4396224.99
+      ],
+      [
+        "endpoint_69",
+        4425366.14
+      ]
+    ],
+    "community_18105000802": [
+      [
+        "endpoint_61",
+        6571425.67
+      ],
+      [
+        "endpoint_68",
+        7229350.84
+      ],
+      [
+        "endpoint_64",
+        7574041.83
+      ]
+    ],
+    "community_18105000901": [
+      [
+        "endpoint_61",
+        3350868.17
+      ],
+      [
+        "endpoint_64",
+        6223434.72
+      ],
+      [
+        "endpoint_69",
+        6292115.87
+      ]
+    ],
+    "community_18105000903": [
+      [
+        "endpoint_61",
+        5953049.39
+      ],
+      [
+        "endpoint_64",
+        8322735.31
+      ],
+      [
+        "endpoint_69",
+        8389794.86
+      ]
+    ],
+    "community_18105000904": [
+      [
+        "endpoint_61",
+        5248942.44
+      ],
+      [
+        "endpoint_64",
+        8297546.0
+      ],
+      [
+        "endpoint_69",
+        8366208.33
+      ]
+    ],
+    "community_18105001001": [
+      [
+        "endpoint_61",
+        3563290.41
+      ],
+      [
+        "endpoint_60",
+        6807401.37
+      ],
+      [
+        "endpoint_70",
+        6949703.01
+      ]
+    ],
+    "community_18105001002": [
+      [
+        "endpoint_61",
+        4917440.56
+      ],
+      [
+        "endpoint_60",
+        6437749.76
+      ],
+      [
+        "endpoint_70",
+        7471466.54
+      ]
+    ],
+    "community_18105001101": [
+      [
+        "endpoint_61",
+        1047969.88
+      ],
+      [
+        "endpoint_70",
+        4588009.0
+      ],
+      [
+        "endpoint_64",
+        5054681.45
+      ]
+    ],
+    "community_18105001102": [
+      [
+        "endpoint_70",
+        2300268.1
+      ],
+      [
+        "endpoint_61",
+        2338767.54
+      ],
+      [
+        "endpoint_60",
+        3968212.85
+      ]
+    ],
+    "community_18105001103": [
+      [
+        "endpoint_60",
+        1233485.93
+      ],
+      [
+        "endpoint_70",
+        2401894.39
+      ],
+      [
+        "endpoint_61",
+        5279512.66
+      ]
+    ],
+    "community_18105001200": [
+      [
+        "endpoint_70",
+        8286627.61
+      ],
+      [
+        "endpoint_60",
+        9399163.13
+      ],
+      [
+        "endpoint_73",
+        11497314.51
+      ]
+    ],
+    "community_18105001301": [
+      [
+        "endpoint_68",
+        7700096.28
+      ],
+      [
+        "endpoint_52",
+        10294747.47
+      ],
+      [
+        "endpoint_69",
+        10718426.4
+      ]
+    ],
+    "community_18105001303": [
+      [
+        "endpoint_68",
+        4096165.48
+      ],
+      [
+        "endpoint_69",
+        7352155.29
+      ],
+      [
+        "endpoint_64",
+        7387572.4
+      ]
+    ],
+    "community_18105001304": [
+      [
+        "endpoint_68",
+        6255013.6
+      ],
+      [
+        "endpoint_69",
+        8354098.22
+      ],
+      [
+        "endpoint_64",
+        8410119.63
+      ]
+    ],
+    "community_18105001305": [
+      [
+        "endpoint_68",
+        1701005.75
+      ],
+      [
+        "endpoint_69",
+        3950975.43
+      ],
+      [
+        "endpoint_64",
+        3991545.5
+      ]
+    ],
+    "community_18105001401": [
+      [
+        "endpoint_52",
+        1369503.87
+      ],
+      [
+        "endpoint_68",
+        12031592.57
+      ],
+      [
+        "endpoint_64",
+        15431108.94
+      ]
+    ],
+    "community_18105001403": [
+      [
+        "endpoint_61",
+        13322172.31
+      ],
+      [
+        "endpoint_68",
+        15282343.18
+      ],
+      [
+        "endpoint_64",
+        15495898.03
+      ]
+    ],
+    "community_18105001404": [
+      [
+        "endpoint_52",
+        8534751.94
+      ],
+      [
+        "endpoint_68",
+        15456430.55
+      ],
+      [
+        "endpoint_64",
+        17849654.62
+      ]
+    ],
+    "community_18105001501": [
+      [
+        "endpoint_60",
+        4243311.67
+      ],
+      [
+        "endpoint_73",
+        7703705.57
+      ],
+      [
+        "endpoint_70",
+        7755083.14
+      ]
+    ],
+    "community_18105001502": [
+      [
+        "endpoint_73",
+        283780.75
+      ],
+      [
+        "endpoint_60",
+        8649381.52
+      ],
+      [
+        "endpoint_70",
+        11693566.17
+      ]
+    ],
+    "community_18105001600": [
+      [
+        "endpoint_61",
+        3307355.14
+      ],
+      [
+        "endpoint_64",
+        3874490.23
+      ],
+      [
+        "endpoint_69",
+        3938897.87
+      ]
+    ],
+    "endpoint_1": [
+      [
+        "endpoint_2",
+        0
+      ],
+      [
+        "plant_58615",
+        1643249.59
+      ]
+    ],
+    "endpoint_2": [
+      [
+        "endpoint_1",
+        0
+      ],
+      [
+        "endpoint_26",
+        0
+      ],
+      [
+        "endpoint_23",
+        0
+      ],
+      [
+        "endpoint_75",
+        0
+      ],
+      [
+        "endpoint_81",
+        0
+      ],
+      [
+        "plant_58942",
+        2360755.79
+      ],
+      [
+        "plant_58953",
+        1949214.83
+      ],
+      [
+        "plant_67060",
+        13731647.41
+      ]
+    ],
+    "endpoint_3": [
+      [
+        "endpoint_4",
+        0
+      ],
+      [
+        "endpoint_17",
+        0
+      ],
+      [
+        "endpoint_30",
+        0
+      ],
+      [
+        "endpoint_15",
+        0
+      ],
+      [
+        "endpoint_56",
+        0
+      ],
+      [
+        "endpoint_79",
+        0
+      ],
+      [
+        "endpoint_84",
+        0
+      ],
+      [
+        "endpoint_78",
+        0
+      ]
+    ],
+    "endpoint_4": [
+      [
+        "endpoint_3",
+        0
+      ]
+    ],
+    "endpoint_5": [
+      [
+        "endpoint_6",
+        0
+      ],
+      [
+        "plant_992",
+        2299025.29
+      ],
+      [
+        "plant_50647",
+        1761875.18
+      ],
+      [
+        "plant_58043",
+        1117840.54
+      ],
+      [
+        "endpoint_72",
+        30569074.81
+      ]
+    ],
+    "endpoint_6": [
+      [
+        "endpoint_5",
+        0
+      ],
+      [
+        "endpoint_7",
+        0
+      ],
+      [
+        "endpoint_33",
+        0
+      ],
+      [
+        "plant_992",
+        1555369.52
+      ],
+      [
+        "plant_58043",
+        1470488.74
+      ],
+      [
+        "endpoint_57",
+        4049949.04
+      ]
+    ],
+    "endpoint_7": [
+      [
+        "endpoint_6",
+        0
+      ],
+      [
+        "endpoint_15",
+        305763.85
+      ],
+      [
+        "endpoint_77",
+        97812098.81
+      ],
+      [
+        "endpoint_82",
+        3310170.67
+      ],
+      [
+        "endpoint_43",
+        20217258.1
+      ],
+      [
+        "endpoint_85",
+        1261341.12
+      ]
+    ],
+    "endpoint_8": [
+      [
+        "endpoint_9",
+        0
+      ],
+      [
+        "plant_50647",
+        1288615.47
+      ],
+      [
+        "plant_58043",
+        492436.09
+      ]
+    ],
+    "endpoint_9": [
+      [
+        "endpoint_8",
+        0
+      ],
+      [
+        "endpoint_12",
+        0
+      ],
+      [
+        "endpoint_15",
+        0
+      ],
+      [
+        "endpoint_31",
+        0
+      ],
+      [
+        "endpoint_42",
+        0
+      ],
+      [
+        "plant_58770",
+        1270850.26
+      ],
+      [
+        "plant_59834",
+        3065298.8
+      ],
+      [
+        "endpoint_82",
+        1601218.85
+      ]
+    ],
+    "endpoint_10": [
+      [
+        "endpoint_11",
+        0
+      ],
+      [
+        "plant_60435",
+        21093478.03
+      ],
+      [
+        "plant_64207",
+        20750894.94
+      ]
+    ],
+    "endpoint_11": [
+      [
+        "endpoint_10",
+        0
+      ],
+      [
+        "endpoint_29",
+        0
+      ],
+      [
+        "endpoint_90",
+        0
+      ],
+      [
+        "plant_66131",
+        17117352.05
+      ],
+      [
+        "endpoint_18",
+        1099794.2
+      ]
+    ],
+    "endpoint_12": [
+      [
+        "endpoint_9",
+        0
+      ],
+      [
+        "endpoint_51",
+        0
+      ],
+      [
+        "endpoint_67",
+        0
+      ],
+      [
+        "endpoint_26",
+        0
+      ],
+      [
+        "plant_58615",
+        2446324.23
+      ]
+    ],
+    "endpoint_13": [
+      [
+        "endpoint_14",
+        0
+      ],
+      [
+        "endpoint_24",
+        0
+      ]
+    ],
+    "endpoint_14": [
+      [
+        "endpoint_13",
+        0
+      ],
+      [
+        "endpoint_24",
+        0
+      ]
+    ],
+    "endpoint_15": [
+      [
+        "endpoint_16",
+        0
+      ],
+      [
+        "endpoint_3",
+        0
+      ],
+      [
+        "endpoint_9",
+        0
+      ],
+      [
+        "endpoint_27",
+        0
+      ],
+      [
+        "endpoint_23",
+        0
+      ],
+      [
+        "plant_990",
+        233451.62
+      ],
+      [
+        "endpoint_7",
+        305763.85
+      ],
+      [
+        "endpoint_85",
+        1370298.71
+      ]
+    ],
+    "endpoint_16": [
+      [
+        "endpoint_15",
+        0
+      ],
+      [
+        "endpoint_47",
+        0
+      ],
+      [
+        "plant_58553",
+        5775409.56
+      ],
+      [
+        "plant_61266",
+        5902121.81
+      ]
+    ],
+    "endpoint_17": [
+      [
+        "endpoint_3",
+        0
+      ]
+    ],
+    "endpoint_18": [
+      [
+        "endpoint_19",
+        0
+      ],
+      [
+        "plant_66131",
+        18205579.52
+      ],
+      [
+        "endpoint_11",
+        1099794.2
+      ],
+      [
+        "endpoint_36",
+        36954517.91
+      ]
+    ],
+    "endpoint_19": [
+      [
+        "endpoint_18",
+        0
+      ],
+      [
+        "endpoint_72",
+        0
+      ],
+      [
+        "plant_54731",
+        12308653.52
+      ],
+      [
+        "plant_54925",
+        12109786.6
+      ],
+      [
+        "endpoint_44",
+        31089363.01
+      ],
+      [
+        "endpoint_76",
+        10579606.94
+      ]
+    ],
+    "endpoint_20": [
+      [
+        "endpoint_21",
+        0
+      ]
+    ],
+    "endpoint_21": [
+      [
+        "endpoint_20",
+        0
+      ],
+      [
+        "endpoint_59",
+        0
+      ],
+      [
+        "endpoint_73",
+        0
+      ],
+      [
+        "endpoint_48",
+        0
+      ],
+      [
+        "endpoint_90",
+        0
+      ],
+      [
+        "plant_7948",
+        9064921.91
+      ],
+      [
+        "plant_59987",
+        18084662.51
+      ]
+    ],
+    "endpoint_22": [
+      [
+        "endpoint_23",
+        0
+      ],
+      [
+        "endpoint_63",
+        0
+      ],
+      [
+        "endpoint_78",
+        0
+      ],
+      [
+        "endpoint_83",
+        0
+      ]
+    ],
+    "endpoint_23": [
+      [
+        "endpoint_22",
+        0
+      ],
+      [
+        "endpoint_39",
+        0
+      ],
+      [
+        "endpoint_2",
+        0
+      ],
+      [
+        "endpoint_74",
+        0
+      ],
+      [
+        "endpoint_15",
+        0
+      ],
+      [
+        "plant_58391",
+        768116.83
+      ],
+      [
+        "plant_59424",
+        308245.09
+      ],
+      [
+        "plant_59823",
+        3483044.19
+      ]
+    ],
+    "endpoint_24": [
+      [
+        "endpoint_25",
+        0
+      ],
+      [
+        "endpoint_32",
+        0
+      ],
+      [
+        "endpoint_34",
+        0
+      ],
+      [
+        "endpoint_13",
+        0
+      ],
+      [
+        "endpoint_50",
+        0
+      ],
+      [
+        "endpoint_48",
+        0
+      ],
+      [
+        "endpoint_54",
+        0
+      ],
+      [
+        "endpoint_62",
+        0
+      ],
+      [
+        "endpoint_14",
+        0
+      ]
+    ],
+    "endpoint_25": [
+      [
+        "endpoint_24",
+        0
+      ]
+    ],
+    "endpoint_26": [
+      [
+        "endpoint_2",
+        0
+      ],
+      [
+        "endpoint_55",
+        0
+      ],
+      [
+        "endpoint_12",
+        0
+      ]
+    ],
+    "endpoint_27": [
+      [
+        "endpoint_28",
+        0
+      ],
+      [
+        "endpoint_31",
+        0
+      ],
+      [
+        "endpoint_42",
+        0
+      ],
+      [
+        "endpoint_15",
+        0
+      ],
+      [
+        "plant_990",
+        69126.48
+      ],
+      [
+        "plant_59172",
+        958556.16
+      ]
+    ],
+    "endpoint_28": [
+      [
+        "endpoint_27",
+        0
+      ],
+      [
+        "plant_992",
+        388102.28
+      ]
+    ],
+    "endpoint_29": [
+      [
+        "endpoint_11",
+        0
+      ],
+      [
+        "plant_55148",
+        25922771.67
+      ],
+      [
+        "plant_65069",
+        17025741.96
+      ],
+      [
+        "plant_66131",
+        8015104.25
+      ],
+      [
+        "endpoint_36",
+        25984513.57
+      ]
+    ],
+    "endpoint_30": [
+      [
+        "endpoint_3",
+        0
+      ]
+    ],
+    "endpoint_31": [
+      [
+        "endpoint_27",
+        0
+      ],
+      [
+        "endpoint_9",
+        0
+      ],
+      [
+        "plant_50647",
+        1158868.22
+      ],
+      [
+        "plant_58770",
+        2874693.32
+      ],
+      [
+        "plant_59172",
+        588637.55
+      ],
+      [
+        "plant_59834",
+        3924496.78
+      ]
+    ],
+    "endpoint_32": [
+      [
+        "endpoint_24",
+        0
+      ],
+      [
+        "endpoint_71",
+        0
+      ],
+      [
+        "endpoint_87",
+        0
+      ],
+      [
+        "plant_59990",
+        985354.68
+      ],
+      [
+        "plant_63324",
+        16793621.84
+      ]
+    ],
+    "endpoint_33": [
+      [
+        "endpoint_6",
+        0
+      ]
+    ],
+    "endpoint_34": [
+      [
+        "endpoint_24",
+        0
+      ],
+      [
+        "plant_63324",
+        18765281.94
+      ]
+    ],
+    "endpoint_35": [
+      [
+        "endpoint_36",
+        0
+      ]
+    ],
+    "endpoint_36": [
+      [
+        "endpoint_35",
+        0
+      ],
+      [
+        "endpoint_77",
+        0
+      ],
+      [
+        "plant_55148",
+        132150.16
+      ],
+      [
+        "plant_59982",
+        18897615.48
+      ],
+      [
+        "plant_65069",
+        11075730.27
+      ],
+      [
+        "endpoint_29",
+        25984513.57
+      ],
+      [
+        "endpoint_18",
+        36954517.91
+      ]
+    ],
+    "endpoint_37": [
+      [
+        "endpoint_38",
+        0
+      ],
+      [
+        "plant_58553",
+        6164417.93
+      ]
+    ],
+    "endpoint_38": [
+      [
+        "endpoint_37",
+        0
+      ],
+      [
+        "endpoint_82",
+        0
+      ],
+      [
+        "endpoint_86",
+        0
+      ],
+      [
+        "plant_991",
+        387723.24
+      ]
+    ],
+    "endpoint_39": [
+      [
+        "endpoint_23",
+        0
+      ],
+      [
+        "plant_58391",
+        3126049.08
+      ],
+      [
+        "plant_58553",
+        3887666.96
+      ],
+      [
+        "plant_59424",
+        3287870.69
+      ]
+    ],
+    "endpoint_40": [
+      [
+        "endpoint_41",
+        0
+      ],
+      [
+        "endpoint_53",
+        0
+      ]
+    ],
+    "endpoint_41": [
+      [
+        "endpoint_40",
+        0
+      ]
+    ],
+    "endpoint_42": [
+      [
+        "endpoint_27",
+        0
+      ],
+      [
+        "endpoint_9",
+        0
+      ],
+      [
+        "plant_990",
+        476147.94
+      ],
+      [
+        "plant_59172",
+        652514.94
+      ]
+    ],
+    "endpoint_43": [
+      [
+        "endpoint_44",
+        0
+      ],
+      [
+        "plant_61267",
+        8941005.67
+      ],
+      [
+        "endpoint_47",
+        8275299.26
+      ],
+      [
+        "endpoint_7",
+        20217258.1
+      ],
+      [
+        "endpoint_57",
+        28955155.28
+      ],
+      [
+        "endpoint_66",
+        16152829.37
+      ]
+    ],
+    "endpoint_44": [
+      [
+        "endpoint_43",
+        0
+      ],
+      [
+        "plant_991",
+        438910.07
+      ],
+      [
+        "endpoint_19",
+        31089363.01
+      ],
+      [
+        "endpoint_77",
+        66173838.07
+      ],
+      [
+        "endpoint_86",
+        219460.3
+      ]
+    ],
+    "endpoint_45": [
+      [
+        "endpoint_46",
+        0
+      ],
+      [
+        "endpoint_52",
+        0
+      ],
+      [
+        "plant_60239",
+        42149539.19
+      ],
+      [
+        "plant_61885",
+        41722824.85
+      ]
+    ],
+    "endpoint_46": [
+      [
+        "endpoint_45",
+        0
+      ],
+      [
+        "plant_60239",
+        5908974.58
+      ],
+      [
+        "plant_61885",
+        5940410.2
+      ]
+    ],
+    "endpoint_47": [
+      [
+        "endpoint_16",
+        0
+      ],
+      [
+        "plant_61266",
+        2194174.77
+      ],
+      [
+        "plant_61267",
+        2776378.29
+      ],
+      [
+        "endpoint_43",
+        8275299.26
+      ]
+    ],
+    "endpoint_48": [
+      [
+        "endpoint_49",
+        0
+      ],
+      [
+        "endpoint_24",
+        0
+      ],
+      [
+        "endpoint_63",
+        0
+      ],
+      [
+        "endpoint_70",
+        0
+      ],
+      [
+        "endpoint_21",
+        0
+      ],
+      [
+        "endpoint_80",
+        0
+      ],
+      [
+        "plant_7948",
+        9359979.38
+      ],
+      [
+        "plant_59987",
+        18274091.72
+      ]
+    ],
+    "endpoint_49": [
+      [
+        "endpoint_48",
+        0
+      ],
+      [
+        "plant_7948",
+        10821437.96
+      ]
+    ],
+    "endpoint_50": [
+      [
+        "endpoint_24",
+        0
+      ],
+      [
+        "endpoint_52",
+        0
+      ]
+    ],
+    "endpoint_51": [
+      [
+        "endpoint_12",
+        0
+      ]
+    ],
+    "endpoint_52": [
+      [
+        "endpoint_45",
+        0
+      ],
+      [
+        "endpoint_68",
+        0
+      ],
+      [
+        "endpoint_50",
+        0
+      ],
+      [
+        "community_18105001301",
+        10294747.47
+      ],
+      [
+        "community_18105001401",
+        1369503.87
+      ],
+      [
+        "community_18105001404",
+        8534751.94
+      ]
+    ],
+    "endpoint_53": [
+      [
+        "endpoint_40",
+        0
+      ],
+      [
+        "endpoint_62",
+        0
+      ],
+      [
+        "endpoint_88",
+        0
+      ],
+      [
+        "endpoint_89",
+        0
+      ],
+      [
+        "plant_59989",
+        16595761.17
+      ]
+    ],
+    "endpoint_54": [
+      [
+        "endpoint_24",
+        0
+      ],
+      [
+        "plant_63921",
+        11234879.81
+      ]
+    ],
+    "endpoint_55": [
+      [
+        "endpoint_26",
+        0
+      ],
+      [
+        "endpoint_57",
+        2320341.66
+      ]
+    ],
+    "endpoint_56": [
+      [
+        "endpoint_3",
+        0
+      ]
+    ],
+    "endpoint_57": [
+      [
+        "endpoint_58",
+        0
+      ],
+      [
+        "endpoint_55",
+        2320341.66
+      ],
+      [
+        "endpoint_6",
+        4049949.04
+      ],
+      [
+        "endpoint_72",
+        30878063.59
+      ],
+      [
+        "endpoint_77",
+        106179751.87
+      ],
+      [
+        "endpoint_82",
+        7614307.81
+      ],
+      [
+        "endpoint_43",
+        28955155.28
+      ],
+      [
+        "endpoint_85",
+        9737619.88
+      ]
+    ],
+    "endpoint_58": [
+      [
+        "endpoint_57",
+        0
+      ]
+    ],
+    "endpoint_59": [
+      [
+        "endpoint_21",
+        0
+      ],
+      [
+        "plant_60435",
+        23837389.0
+      ],
+      [
+        "plant_64207",
+        24160538.23
+      ]
+    ],
+    "endpoint_60": [
+      [
+        "endpoint_61",
+        0
+      ],
+      [
+        "community_18105001001",
+        6807401.37
+      ],
+      [
+        "community_18105001002",
+        6437749.76
+      ],
+      [
+        "community_18105001102",
+        3968212.85
+      ],
+      [
+        "community_18105001103",
+        1233485.93
+      ],
+      [
+        "community_18105001200",
+        9399163.13
+      ],
+      [
+        "community_18105001501",
+        4243311.67
+      ],
+      [
+        "community_18105001502",
+        8649381.52
+      ]
+    ],
+    "endpoint_61": [
+      [
+        "endpoint_60",
+        0
+      ],
+      [
+        "endpoint_64",
+        0
+      ],
+      [
+        "endpoint_70",
+        0
+      ],
+      [
+        "datacenter_203432103",
+        4404353.31
+      ],
+      [
+        "community_18105000100",
+        2153216.36
+      ],
+      [
+        "community_18105000201",
+        3950184.76
+      ],
+      [
+        "community_18105000202",
+        2941236.24
+      ],
+      [
+        "community_18105000301",
+        1173152.39
+      ],
+      [
+        "community_18105000302",
+        2277635.71
+      ],
+      [
+        "community_18105000401",
+        1922421.73
+      ],
+      [
+        "community_18105000402",
+        1458324.55
+      ],
+      [
+        "community_18105000502",
+        4752620.3
+      ],
+      [
+        "community_18105000601",
+        2675859.84
+      ],
+      [
+        "community_18105000802",
+        6571425.67
+      ],
+      [
+        "community_18105000901",
+        3350868.17
+      ],
+      [
+        "community_18105000903",
+        5953049.39
+      ],
+      [
+        "community_18105000904",
+        5248942.44
+      ],
+      [
+        "community_18105001001",
+        3563290.41
+      ],
+      [
+        "community_18105001002",
+        4917440.56
+      ],
+      [
+        "community_18105001101",
+        1047969.88
+      ],
+      [
+        "community_18105001102",
+        2338767.54
+      ],
+      [
+        "community_18105001103",
+        5279512.66
+      ],
+      [
+        "community_18105001403",
+        13322172.31
+      ],
+      [
+        "community_18105001600",
+        3307355.14
+      ]
+    ],
+    "endpoint_62": [
+      [
+        "endpoint_24",
+        0
+      ],
+      [
+        "endpoint_53",
+        0
+      ]
+    ],
+    "endpoint_63": [
+      [
+        "endpoint_48",
+        0
+      ],
+      [
+        "endpoint_22",
+        0
+      ],
+      [
+        "plant_59987",
+        2773763.31
+      ]
+    ],
+    "endpoint_64": [
+      [
+        "endpoint_61",
+        0
+      ],
+      [
+        "endpoint_69",
+        0
+      ],
+      [
+        "plant_59985",
+        11595230.1
+      ],
+      [
+        "datacenter_203432103",
+        6304137.33
+      ],
+      [
+        "community_18105000100",
+        3565316.75
+      ],
+      [
+        "community_18105000201",
+        5040735.38
+      ],
+      [
+        "community_18105000202",
+        4928280.11
+      ],
+      [
+        "community_18105000301",
+        4164334.04
+      ],
+      [
+        "community_18105000302",
+        5304422.21
+      ],
+      [
+        "community_18105000401",
+        2103512.92
+      ],
+      [
+        "community_18105000402",
+        3318143.03
+      ],
+      [
+        "community_18105000501",
+        2865242.64
+      ],
+      [
+        "community_18105000601",
+        2081246.41
+      ],
+      [
+        "community_18105000602",
+        2733817.43
+      ],
+      [
+        "community_18105000700",
+        7245339.88
+      ],
+      [
+        "community_18105000801",
+        4396224.99
+      ],
+      [
+        "community_18105000802",
+        7574041.83
+      ],
+      [
+        "community_18105000901",
+        6223434.72
+      ],
+      [
+        "community_18105000903",
+        8322735.31
+      ],
+      [
+        "community_18105000904",
+        8297546.0
+      ],
+      [
+        "community_18105001101",
+        5054681.45
+      ],
+      [
+        "community_18105001303",
+        7387572.4
+      ],
+      [
+        "community_18105001304",
+        8410119.63
+      ],
+      [
+        "community_18105001305",
+        3991545.5
+      ],
+      [
+        "community_18105001401",
+        15431108.94
+      ],
+      [
+        "community_18105001403",
+        15495898.03
+      ],
+      [
+        "community_18105001404",
+        17849654.62
+      ],
+      [
+        "community_18105001600",
+        3874490.23
+      ]
+    ],
+    "endpoint_65": [
+      [
+        "endpoint_66",
+        0
+      ],
+      [
+        "endpoint_76",
+        0
+      ],
+      [
+        "endpoint_85",
+        0
+      ],
+      [
+        "plant_54731",
+        15052696.63
+      ],
+      [
+        "plant_54925",
+        13314456.04
+      ]
+    ],
+    "endpoint_66": [
+      [
+        "endpoint_65",
+        0
+      ],
+      [
+        "endpoint_43",
+        16152829.37
+      ]
+    ],
+    "endpoint_67": [
+      [
+        "endpoint_12",
+        0
+      ],
+      [
+        "plant_58615",
+        1098013.8
+      ]
+    ],
+    "endpoint_68": [
+      [
+        "endpoint_52",
+        0
+      ],
+      [
+        "plant_59985",
+        9057272.96
+      ],
+      [
+        "community_18105000602",
+        3660980.22
+      ],
+      [
+        "community_18105000700",
+        4546535.99
+      ],
+      [
+        "community_18105000801",
+        2596873.91
+      ],
+      [
+        "community_18105000802",
+        7229350.84
+      ],
+      [
+        "community_18105001301",
+        7700096.28
+      ],
+      [
+        "community_18105001303",
+        4096165.48
+      ],
+      [
+        "community_18105001304",
+        6255013.6
+      ],
+      [
+        "community_18105001305",
+        1701005.75
+      ],
+      [
+        "community_18105001401",
+        12031592.57
+      ],
+      [
+        "community_18105001403",
+        15282343.18
+      ],
+      [
+        "community_18105001404",
+        15456430.55
+      ]
+    ],
+    "endpoint_69": [
+      [
+        "endpoint_64",
+        0
+      ],
+      [
+        "plant_59985",
+        11541824.97
+      ],
+      [
+        "datacenter_203432103",
+        6370554.07
+      ],
+      [
+        "community_18105000100",
+        3633887.56
+      ],
+      [
+        "community_18105000201",
+        5104866.93
+      ],
+      [
+        "community_18105000202",
+        4996372.86
+      ],
+      [
+        "community_18105000301",
+        4231357.94
+      ],
+      [
+        "community_18105000302",
+        5372775.75
+      ],
+      [
+        "community_18105000401",
+        2160766.01
+      ],
+      [
+        "community_18105000402",
+        3363285.18
+      ],
+      [
+        "community_18105000501",
+        2842323.38
+      ],
+      [
+        "community_18105000502",
+        4910885.3
+      ],
+      [
+        "community_18105000601",
+        2149216.31
+      ],
+      [
+        "community_18105000602",
+        2790921.91
+      ],
+      [
+        "community_18105000700",
+        7269768.59
+      ],
+      [
+        "community_18105000801",
+        4425366.14
+      ],
+      [
+        "community_18105000901",
+        6292115.87
+      ],
+      [
+        "community_18105000903",
+        8389794.86
+      ],
+      [
+        "community_18105000904",
+        8366208.33
+      ],
+      [
+        "community_18105001301",
+        10718426.4
+      ],
+      [
+        "community_18105001303",
+        7352155.29
+      ],
+      [
+        "community_18105001304",
+        8354098.22
+      ],
+      [
+        "community_18105001305",
+        3950975.43
+      ],
+      [
+        "community_18105001600",
+        3938897.87
+      ]
+    ],
+    "endpoint_70": [
+      [
+        "endpoint_48",
+        0
+      ],
+      [
+        "endpoint_61",
+        0
+      ],
+      [
+        "community_18105000501",
+        4017742.69
+      ],
+      [
+        "community_18105000502",
+        1940113.83
+      ],
+      [
+        "community_18105001001",
+        6949703.01
+      ],
+      [
+        "community_18105001002",
+        7471466.54
+      ],
+      [
+        "community_18105001101",
+        4588009.0
+      ],
+      [
+        "community_18105001102",
+        2300268.1
+      ],
+      [
+        "community_18105001103",
+        2401894.39
+      ],
+      [
+        "community_18105001200",
+        8286627.61
+      ],
+      [
+        "community_18105001501",
+        7755083.14
+      ],
+      [
+        "community_18105001502",
+        11693566.17
+      ]
+    ],
+    "endpoint_71": [
+      [
+        "endpoint_32",
+        0
+      ],
+      [
+        "plant_58552",
+        2494826.38
+      ],
+      [
+        "plant_58556",
+        2494826.38
+      ],
+      [
+        "plant_63921",
+        20519382.4
+      ]
+    ],
+    "endpoint_72": [
+      [
+        "endpoint_19",
+        0
+      ],
+      [
+        "plant_54731",
+        13047236.94
+      ],
+      [
+        "plant_67060",
+        6816317.34
+      ],
+      [
+        "endpoint_5",
+        30569074.81
+      ],
+      [
+        "endpoint_82",
+        28082150.31
+      ],
+      [
+        "endpoint_57",
+        30878063.59
+      ]
+    ],
+    "endpoint_73": [
+      [
+        "endpoint_21",
+        0
+      ],
+      [
+        "community_18105001200",
+        11497314.51
+      ],
+      [
+        "community_18105001501",
+        7703705.57
+      ],
+      [
+        "community_18105001502",
+        283780.75
+      ]
+    ],
+    "endpoint_74": [
+      [
+        "endpoint_23",
+        0
+      ],
+      [
+        "plant_54925",
+        14653359.54
+      ],
+      [
+        "plant_58391",
+        3255215.94
+      ],
+      [
+        "plant_59424",
+        3210868.41
+      ],
+      [
+        "plant_59823",
+        953169.45
+      ]
+    ],
+    "endpoint_75": [
+      [
+        "endpoint_2",
+        0
+      ],
+      [
+        "plant_58942",
+        3418516.74
+      ],
+      [
+        "plant_58953",
+        2991638.27
+      ],
+      [
+        "plant_67060",
+        13635016.36
+      ]
+    ],
+    "endpoint_76": [
+      [
+        "endpoint_65",
+        0
+      ],
+      [
+        "endpoint_19",
+        10579606.94
+      ],
+      [
+        "endpoint_77",
+        68725872.26
+      ]
+    ],
+    "endpoint_77": [
+      [
+        "endpoint_36",
+        0
+      ],
+      [
+        "plant_55148",
+        2611106.39
+      ],
+      [
+        "plant_59982",
+        20723821.72
+      ],
+      [
+        "plant_60239",
+        50215464.68
+      ],
+      [
+        "plant_61885",
+        44454807.18
+      ],
+      [
+        "plant_65069",
+        12976744.79
+      ],
+      [
+        "endpoint_7",
+        97812098.81
+      ],
+      [
+        "endpoint_86",
+        66013526.29
+      ],
+      [
+        "endpoint_44",
+        66173838.07
+      ],
+      [
+        "endpoint_57",
+        106179751.87
+      ],
+      [
+        "endpoint_76",
+        68725872.26
+      ]
+    ],
+    "endpoint_78": [
+      [
+        "endpoint_22",
+        0
+      ],
+      [
+        "endpoint_3",
+        0
+      ],
+      [
+        "plant_59990",
+        13040909.18
+      ],
+      [
+        "plant_61266",
+        3462068.27
+      ],
+      [
+        "plant_61267",
+        2095606.32
+      ]
+    ],
+    "endpoint_79": [
+      [
+        "endpoint_3",
+        0
+      ]
+    ],
+    "endpoint_80": [
+      [
+        "endpoint_48",
+        0
+      ]
+    ],
+    "endpoint_81": [
+      [
+        "endpoint_2",
+        0
+      ],
+      [
+        "plant_58942",
+        1944814.21
+      ],
+      [
+        "plant_58953",
+        2359820.39
+      ],
+      [
+        "plant_59823",
+        2862756.85
+      ]
+    ],
+    "endpoint_82": [
+      [
+        "endpoint_38",
+        0
+      ],
+      [
+        "plant_58770",
+        1040851.15
+      ],
+      [
+        "plant_59834",
+        2291107.39
+      ],
+      [
+        "endpoint_9",
+        1601218.85
+      ],
+      [
+        "endpoint_7",
+        3310170.67
+      ],
+      [
+        "endpoint_72",
+        28082150.31
+      ],
+      [
+        "endpoint_57",
+        7614307.81
+      ],
+      [
+        "endpoint_85",
+        4541440.23
+      ]
+    ],
+    "endpoint_83": [
+      [
+        "endpoint_22",
+        0
+      ],
+      [
+        "plant_58552",
+        7526292.43
+      ],
+      [
+        "plant_58556",
+        7526292.43
+      ]
+    ],
+    "endpoint_84": [
+      [
+        "endpoint_3",
+        0
+      ],
+      [
+        "plant_58552",
+        2706993.31
+      ],
+      [
+        "plant_58556",
+        2706993.31
+      ]
+    ],
+    "endpoint_85": [
+      [
+        "endpoint_65",
+        0
+      ],
+      [
+        "endpoint_15",
+        1370298.71
+      ],
+      [
+        "endpoint_7",
+        1261341.12
+      ],
+      [
+        "endpoint_82",
+        4541440.23
+      ],
+      [
+        "endpoint_57",
+        9737619.88
+      ]
+    ],
+    "endpoint_86": [
+      [
+        "endpoint_38",
+        0
+      ],
+      [
+        "plant_991",
+        466784.32
+      ],
+      [
+        "endpoint_77",
+        66013526.29
+      ],
+      [
+        "endpoint_44",
+        219460.3
+      ]
+    ],
+    "endpoint_87": [
+      [
+        "endpoint_32",
+        0
+      ],
+      [
+        "plant_59990",
+        4277673.39
+      ],
+      [
+        "plant_63324",
+        13797063.22
+      ],
+      [
+        "plant_63921",
+        20687795.85
+      ]
+    ],
+    "endpoint_88": [
+      [
+        "endpoint_53",
+        0
+      ],
+      [
+        "plant_59989",
+        17355176.86
+      ]
+    ],
+    "endpoint_89": [
+      [
+        "endpoint_53",
+        0
+      ],
+      [
+        "plant_59989",
+        13724357.69
+      ]
+    ],
+    "endpoint_90": [
+      [
+        "endpoint_11",
+        0
+      ],
+      [
+        "endpoint_21",
+        0
+      ],
+      [
+        "plant_59982",
+        11593620.4
+      ],
+      [
+        "plant_60435",
+        3408818.39
+      ],
+      [
+        "plant_64207",
+        3142220.6
+      ]
+    ]
+  },
+  "terminals": [
+    "plant_990",
+    "plant_991",
+    "plant_992",
+    "plant_7948",
+    "plant_50647",
+    "plant_54731",
+    "plant_54925",
+    "plant_55148",
+    "plant_58043",
+    "plant_58391",
+    "plant_58552",
+    "plant_58553",
+    "plant_58556",
+    "plant_58615",
+    "plant_58770",
+    "plant_58942",
+    "plant_58953",
+    "plant_59172",
+    "plant_59424",
+    "plant_59823",
+    "plant_59834",
+    "plant_59982",
+    "plant_59985",
+    "plant_59987",
+    "plant_59989",
+    "plant_59990",
+    "plant_60239",
+    "plant_60435",
+    "plant_61266",
+    "plant_61267",
+    "plant_61885",
+    "plant_63324",
+    "plant_63921",
+    "plant_64207",
+    "plant_65069",
+    "plant_66131",
+    "plant_67060",
+    "datacenter_203432103",
+    "community_18105000100",
+    "community_18105000201",
+    "community_18105000202",
+    "community_18105000301",
+    "community_18105000302",
+    "community_18105000401",
+    "community_18105000402",
+    "community_18105000501",
+    "community_18105000502",
+    "community_18105000601",
+    "community_18105000602",
+    "community_18105000700",
+    "community_18105000801",
+    "community_18105000802",
+    "community_18105000901",
+    "community_18105000903",
+    "community_18105000904",
+    "community_18105001001",
+    "community_18105001002",
+    "community_18105001101",
+    "community_18105001102",
+    "community_18105001103",
+    "community_18105001200",
+    "community_18105001301",
+    "community_18105001303",
+    "community_18105001304",
+    "community_18105001305",
+    "community_18105001401",
+    "community_18105001403",
+    "community_18105001404",
+    "community_18105001501",
+    "community_18105001502",
+    "community_18105001600"
+  ],
+  "existing_edges": [
+    {
+      "line_id": 100523,
+      "from": "endpoint_1",
+      "to": "endpoint_2",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 102142,
+      "from": "endpoint_3",
+      "to": "endpoint_4",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 102157,
+      "from": "endpoint_5",
+      "to": "endpoint_6",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 102479,
+      "from": "endpoint_7",
+      "to": "endpoint_6",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 103887,
+      "from": "endpoint_8",
+      "to": "endpoint_9",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 104016,
+      "from": "endpoint_10",
+      "to": "endpoint_11",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 104230,
+      "from": "endpoint_9",
+      "to": "endpoint_12",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 104732,
+      "from": "endpoint_13",
+      "to": "endpoint_14",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 104744,
+      "from": "endpoint_15",
+      "to": "endpoint_16",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 105761,
+      "from": "endpoint_3",
+      "to": "endpoint_17",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 106210,
+      "from": "endpoint_18",
+      "to": "endpoint_19",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 107533,
+      "from": "endpoint_20",
+      "to": "endpoint_21",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 108082,
+      "from": "endpoint_22",
+      "to": "endpoint_23",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 108318,
+      "from": "endpoint_24",
+      "to": "endpoint_25",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 108709,
+      "from": "endpoint_26",
+      "to": "endpoint_2",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 110246,
+      "from": "endpoint_27",
+      "to": "endpoint_28",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 111242,
+      "from": "endpoint_11",
+      "to": "endpoint_29",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 111977,
+      "from": "endpoint_3",
+      "to": "endpoint_30",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 112352,
+      "from": "endpoint_15",
+      "to": "endpoint_3",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 113770,
+      "from": "endpoint_27",
+      "to": "endpoint_31",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 114024,
+      "from": "endpoint_24",
+      "to": "endpoint_32",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 115141,
+      "from": "endpoint_33",
+      "to": "endpoint_6",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 115181,
+      "from": "endpoint_34",
+      "to": "endpoint_24",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 115793,
+      "from": "endpoint_35",
+      "to": "endpoint_36",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 115990,
+      "from": "endpoint_37",
+      "to": "endpoint_38",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 116130,
+      "from": "endpoint_24",
+      "to": "endpoint_13",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 116902,
+      "from": "endpoint_39",
+      "to": "endpoint_23",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 117522,
+      "from": "endpoint_40",
+      "to": "endpoint_41",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 117676,
+      "from": "endpoint_27",
+      "to": "endpoint_42",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 118257,
+      "from": "endpoint_43",
+      "to": "endpoint_44",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 118898,
+      "from": "endpoint_45",
+      "to": "endpoint_46",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 119255,
+      "from": "endpoint_16",
+      "to": "endpoint_47",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 119620,
+      "from": "endpoint_48",
+      "to": "endpoint_49",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 119652,
+      "from": "endpoint_50",
+      "to": "endpoint_24",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 120416,
+      "from": "endpoint_12",
+      "to": "endpoint_51",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 120751,
+      "from": "endpoint_52",
+      "to": "endpoint_45",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 121401,
+      "from": "endpoint_48",
+      "to": "endpoint_24",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 121844,
+      "from": "endpoint_40",
+      "to": "endpoint_53",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 122087,
+      "from": "endpoint_24",
+      "to": "endpoint_54",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 122605,
+      "from": "endpoint_26",
+      "to": "endpoint_55",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 122925,
+      "from": "endpoint_56",
+      "to": "endpoint_3",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 123367,
+      "from": "endpoint_57",
+      "to": "endpoint_58",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 125191,
+      "from": "endpoint_21",
+      "to": "endpoint_59",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 125200,
+      "from": "endpoint_60",
+      "to": "endpoint_61",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 125679,
+      "from": "endpoint_7",
+      "to": "endpoint_6",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 126240,
+      "from": "endpoint_15",
+      "to": "endpoint_9",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 126332,
+      "from": "endpoint_24",
+      "to": "endpoint_62",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 126488,
+      "from": "endpoint_63",
+      "to": "endpoint_48",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 126632,
+      "from": "endpoint_61",
+      "to": "endpoint_64",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 127431,
+      "from": "endpoint_14",
+      "to": "endpoint_24",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 129428,
+      "from": "endpoint_65",
+      "to": "endpoint_66",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 132191,
+      "from": "endpoint_2",
+      "to": "endpoint_23",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 132487,
+      "from": "endpoint_22",
+      "to": "endpoint_63",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 133339,
+      "from": "endpoint_12",
+      "to": "endpoint_67",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 133641,
+      "from": "endpoint_52",
+      "to": "endpoint_68",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 133694,
+      "from": "endpoint_15",
+      "to": "endpoint_27",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 134807,
+      "from": "endpoint_6",
+      "to": "endpoint_5",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 135925,
+      "from": "endpoint_64",
+      "to": "endpoint_69",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 136032,
+      "from": "endpoint_48",
+      "to": "endpoint_70",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 136303,
+      "from": "endpoint_53",
+      "to": "endpoint_62",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 138652,
+      "from": "endpoint_71",
+      "to": "endpoint_32",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 141700,
+      "from": "endpoint_19",
+      "to": "endpoint_72",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 141837,
+      "from": "endpoint_21",
+      "to": "endpoint_73",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 142477,
+      "from": "endpoint_74",
+      "to": "endpoint_23",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 144544,
+      "from": "endpoint_2",
+      "to": "endpoint_75",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 145159,
+      "from": "endpoint_76",
+      "to": "endpoint_65",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 145593,
+      "from": "endpoint_36",
+      "to": "endpoint_77",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 145656,
+      "from": "endpoint_31",
+      "to": "endpoint_9",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 145884,
+      "from": "endpoint_22",
+      "to": "endpoint_78",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 146074,
+      "from": "endpoint_12",
+      "to": "endpoint_26",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 146378,
+      "from": "endpoint_48",
+      "to": "endpoint_21",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 146523,
+      "from": "endpoint_79",
+      "to": "endpoint_3",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 146636,
+      "from": "endpoint_80",
+      "to": "endpoint_48",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 147143,
+      "from": "endpoint_23",
+      "to": "endpoint_15",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 148034,
+      "from": "endpoint_52",
+      "to": "endpoint_50",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 148337,
+      "from": "endpoint_9",
+      "to": "endpoint_42",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 149236,
+      "from": "endpoint_2",
+      "to": "endpoint_81",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 149493,
+      "from": "endpoint_38",
+      "to": "endpoint_82",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 149564,
+      "from": "endpoint_36",
+      "to": "endpoint_77",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 150828,
+      "from": "endpoint_61",
+      "to": "endpoint_70",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 156399,
+      "from": "endpoint_22",
+      "to": "endpoint_83",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 156566,
+      "from": "endpoint_3",
+      "to": "endpoint_17",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 157691,
+      "from": "endpoint_84",
+      "to": "endpoint_3",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 158440,
+      "from": "endpoint_78",
+      "to": "endpoint_3",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 163304,
+      "from": "endpoint_85",
+      "to": "endpoint_65",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 163321,
+      "from": "endpoint_86",
+      "to": "endpoint_38",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 163421,
+      "from": "endpoint_87",
+      "to": "endpoint_32",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 167037,
+      "from": "endpoint_88",
+      "to": "endpoint_53",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 171176,
+      "from": "endpoint_89",
+      "to": "endpoint_53",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 179034,
+      "from": "endpoint_11",
+      "to": "endpoint_90",
+      "cost": 0,
+      "type": "existing"
+    },
+    {
+      "line_id": 180037,
+      "from": "endpoint_90",
+      "to": "endpoint_21",
+      "cost": 0,
+      "type": "existing"
+    }
+  ],
+  "candidate_edges": [
+    {
+      "from": "plant_990",
+      "to": "endpoint_27",
+      "distance_km": 0.06912647579267016,
+      "cost": 69126.48,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_990",
+      "to": "endpoint_15",
+      "distance_km": 0.23345161601643688,
+      "cost": 233451.62,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_990",
+      "to": "endpoint_42",
+      "distance_km": 0.47614794448457903,
+      "cost": 476147.94,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_991",
+      "to": "endpoint_38",
+      "distance_km": 0.38772323752721055,
+      "cost": 387723.24,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_991",
+      "to": "endpoint_44",
+      "distance_km": 0.43891007105016294,
+      "cost": 438910.07,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_991",
+      "to": "endpoint_86",
+      "distance_km": 0.4667843177727083,
+      "cost": 466784.32,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_992",
+      "to": "endpoint_28",
+      "distance_km": 0.3881022823386903,
+      "cost": 388102.28,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_992",
+      "to": "endpoint_6",
+      "distance_km": 1.5553695178541085,
+      "cost": 1555369.52,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_992",
+      "to": "endpoint_5",
+      "distance_km": 2.2990252913541194,
+      "cost": 2299025.29,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_7948",
+      "to": "endpoint_21",
+      "distance_km": 9.064921907075671,
+      "cost": 9064921.91,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_7948",
+      "to": "endpoint_48",
+      "distance_km": 9.359979376186324,
+      "cost": 9359979.38,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_7948",
+      "to": "endpoint_49",
+      "distance_km": 10.821437960749241,
+      "cost": 10821437.96,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_50647",
+      "to": "endpoint_31",
+      "distance_km": 1.1588682190435347,
+      "cost": 1158868.22,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_50647",
+      "to": "endpoint_8",
+      "distance_km": 1.2886154722349081,
+      "cost": 1288615.47,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_50647",
+      "to": "endpoint_5",
+      "distance_km": 1.7618751755543045,
+      "cost": 1761875.18,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_54731",
+      "to": "endpoint_19",
+      "distance_km": 12.308653515027103,
+      "cost": 12308653.52,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_54731",
+      "to": "endpoint_72",
+      "distance_km": 13.04723694164824,
+      "cost": 13047236.94,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_54731",
+      "to": "endpoint_65",
+      "distance_km": 15.052696633964104,
+      "cost": 15052696.63,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_54925",
+      "to": "endpoint_19",
+      "distance_km": 12.109786597541538,
+      "cost": 12109786.6,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_54925",
+      "to": "endpoint_65",
+      "distance_km": 13.314456039107977,
+      "cost": 13314456.04,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_54925",
+      "to": "endpoint_74",
+      "distance_km": 14.653359540615211,
+      "cost": 14653359.54,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_55148",
+      "to": "endpoint_36",
+      "distance_km": 0.13215015795600257,
+      "cost": 132150.16,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_55148",
+      "to": "endpoint_77",
+      "distance_km": 2.6111063930864624,
+      "cost": 2611106.39,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_55148",
+      "to": "endpoint_29",
+      "distance_km": 25.92277167215715,
+      "cost": 25922771.67,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58043",
+      "to": "endpoint_8",
+      "distance_km": 0.4924360928649467,
+      "cost": 492436.09,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58043",
+      "to": "endpoint_5",
+      "distance_km": 1.1178405424416247,
+      "cost": 1117840.54,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58043",
+      "to": "endpoint_6",
+      "distance_km": 1.470488737784815,
+      "cost": 1470488.74,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58391",
+      "to": "endpoint_23",
+      "distance_km": 0.7681168302001283,
+      "cost": 768116.83,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58391",
+      "to": "endpoint_39",
+      "distance_km": 3.126049082416606,
+      "cost": 3126049.08,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58391",
+      "to": "endpoint_74",
+      "distance_km": 3.2552159438306982,
+      "cost": 3255215.94,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58552",
+      "to": "endpoint_71",
+      "distance_km": 2.494826377004873,
+      "cost": 2494826.38,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58552",
+      "to": "endpoint_84",
+      "distance_km": 2.7069933134354836,
+      "cost": 2706993.31,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58552",
+      "to": "endpoint_83",
+      "distance_km": 7.526292429317574,
+      "cost": 7526292.43,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58553",
+      "to": "endpoint_39",
+      "distance_km": 3.8876669615993333,
+      "cost": 3887666.96,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58553",
+      "to": "endpoint_16",
+      "distance_km": 5.775409558418406,
+      "cost": 5775409.56,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58553",
+      "to": "endpoint_37",
+      "distance_km": 6.164417934698358,
+      "cost": 6164417.93,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58556",
+      "to": "endpoint_71",
+      "distance_km": 2.494826377004873,
+      "cost": 2494826.38,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58556",
+      "to": "endpoint_84",
+      "distance_km": 2.7069933134354836,
+      "cost": 2706993.31,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58556",
+      "to": "endpoint_83",
+      "distance_km": 7.526292429317574,
+      "cost": 7526292.43,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58615",
+      "to": "endpoint_67",
+      "distance_km": 1.098013796524997,
+      "cost": 1098013.8,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58615",
+      "to": "endpoint_1",
+      "distance_km": 1.6432495931617614,
+      "cost": 1643249.59,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58615",
+      "to": "endpoint_12",
+      "distance_km": 2.4463242280623354,
+      "cost": 2446324.23,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58770",
+      "to": "endpoint_82",
+      "distance_km": 1.0408511548773332,
+      "cost": 1040851.15,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58770",
+      "to": "endpoint_9",
+      "distance_km": 1.2708502561175297,
+      "cost": 1270850.26,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58770",
+      "to": "endpoint_31",
+      "distance_km": 2.874693321308241,
+      "cost": 2874693.32,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58942",
+      "to": "endpoint_81",
+      "distance_km": 1.9448142067010468,
+      "cost": 1944814.21,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58942",
+      "to": "endpoint_2",
+      "distance_km": 2.3607557867684172,
+      "cost": 2360755.79,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58942",
+      "to": "endpoint_75",
+      "distance_km": 3.418516742098709,
+      "cost": 3418516.74,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58953",
+      "to": "endpoint_2",
+      "distance_km": 1.9492148277357573,
+      "cost": 1949214.83,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58953",
+      "to": "endpoint_81",
+      "distance_km": 2.3598203853310427,
+      "cost": 2359820.39,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_58953",
+      "to": "endpoint_75",
+      "distance_km": 2.991638268829196,
+      "cost": 2991638.27,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59172",
+      "to": "endpoint_31",
+      "distance_km": 0.5886375459454527,
+      "cost": 588637.55,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59172",
+      "to": "endpoint_42",
+      "distance_km": 0.6525149379816383,
+      "cost": 652514.94,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59172",
+      "to": "endpoint_27",
+      "distance_km": 0.9585561619741287,
+      "cost": 958556.16,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59424",
+      "to": "endpoint_23",
+      "distance_km": 0.3082450942413974,
+      "cost": 308245.09,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59424",
+      "to": "endpoint_74",
+      "distance_km": 3.2108684134003314,
+      "cost": 3210868.41,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59424",
+      "to": "endpoint_39",
+      "distance_km": 3.287870688044393,
+      "cost": 3287870.69,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59823",
+      "to": "endpoint_74",
+      "distance_km": 0.9531694548173177,
+      "cost": 953169.45,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59823",
+      "to": "endpoint_81",
+      "distance_km": 2.8627568516093054,
+      "cost": 2862756.85,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59823",
+      "to": "endpoint_23",
+      "distance_km": 3.4830441903679943,
+      "cost": 3483044.19,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59834",
+      "to": "endpoint_82",
+      "distance_km": 2.2911073910610043,
+      "cost": 2291107.39,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59834",
+      "to": "endpoint_9",
+      "distance_km": 3.065298795250486,
+      "cost": 3065298.8,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59834",
+      "to": "endpoint_31",
+      "distance_km": 3.924496777533202,
+      "cost": 3924496.78,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59982",
+      "to": "endpoint_90",
+      "distance_km": 11.593620396160844,
+      "cost": 11593620.4,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59982",
+      "to": "endpoint_36",
+      "distance_km": 18.897615482388918,
+      "cost": 18897615.48,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59982",
+      "to": "endpoint_77",
+      "distance_km": 20.723821716140392,
+      "cost": 20723821.72,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59985",
+      "to": "endpoint_68",
+      "distance_km": 9.057272955254284,
+      "cost": 9057272.96,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59985",
+      "to": "endpoint_69",
+      "distance_km": 11.541824966783672,
+      "cost": 11541824.97,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59985",
+      "to": "endpoint_64",
+      "distance_km": 11.595230097445,
+      "cost": 11595230.1,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59987",
+      "to": "endpoint_63",
+      "distance_km": 2.7737633136924824,
+      "cost": 2773763.31,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59987",
+      "to": "endpoint_21",
+      "distance_km": 18.08466251389191,
+      "cost": 18084662.51,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59987",
+      "to": "endpoint_48",
+      "distance_km": 18.274091724160623,
+      "cost": 18274091.72,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59989",
+      "to": "endpoint_89",
+      "distance_km": 13.724357686187656,
+      "cost": 13724357.69,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59989",
+      "to": "endpoint_53",
+      "distance_km": 16.595761165739223,
+      "cost": 16595761.17,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59989",
+      "to": "endpoint_88",
+      "distance_km": 17.35517685825576,
+      "cost": 17355176.86,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59990",
+      "to": "endpoint_32",
+      "distance_km": 0.9853546760590017,
+      "cost": 985354.68,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59990",
+      "to": "endpoint_87",
+      "distance_km": 4.277673393557179,
+      "cost": 4277673.39,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_59990",
+      "to": "endpoint_78",
+      "distance_km": 13.040909182758643,
+      "cost": 13040909.18,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_60239",
+      "to": "endpoint_46",
+      "distance_km": 5.908974576444546,
+      "cost": 5908974.58,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_60239",
+      "to": "endpoint_45",
+      "distance_km": 42.14953918800436,
+      "cost": 42149539.19,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_60239",
+      "to": "endpoint_77",
+      "distance_km": 50.21546468168899,
+      "cost": 50215464.68,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_60435",
+      "to": "endpoint_90",
+      "distance_km": 3.4088183919351853,
+      "cost": 3408818.39,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_60435",
+      "to": "endpoint_10",
+      "distance_km": 21.09347803159317,
+      "cost": 21093478.03,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_60435",
+      "to": "endpoint_59",
+      "distance_km": 23.83738900028316,
+      "cost": 23837389.0,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_61266",
+      "to": "endpoint_47",
+      "distance_km": 2.1941747738506785,
+      "cost": 2194174.77,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_61266",
+      "to": "endpoint_78",
+      "distance_km": 3.462068273975632,
+      "cost": 3462068.27,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_61266",
+      "to": "endpoint_16",
+      "distance_km": 5.902121810217256,
+      "cost": 5902121.81,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_61267",
+      "to": "endpoint_78",
+      "distance_km": 2.0956063170398362,
+      "cost": 2095606.32,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_61267",
+      "to": "endpoint_47",
+      "distance_km": 2.776378288799092,
+      "cost": 2776378.29,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_61267",
+      "to": "endpoint_43",
+      "distance_km": 8.94100567062177,
+      "cost": 8941005.67,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_61885",
+      "to": "endpoint_46",
+      "distance_km": 5.940410198607892,
+      "cost": 5940410.2,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_61885",
+      "to": "endpoint_45",
+      "distance_km": 41.72282485295972,
+      "cost": 41722824.85,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_61885",
+      "to": "endpoint_77",
+      "distance_km": 44.45480717643502,
+      "cost": 44454807.18,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_63324",
+      "to": "endpoint_87",
+      "distance_km": 13.797063220347303,
+      "cost": 13797063.22,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_63324",
+      "to": "endpoint_32",
+      "distance_km": 16.79362184208778,
+      "cost": 16793621.84,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_63324",
+      "to": "endpoint_34",
+      "distance_km": 18.765281935683507,
+      "cost": 18765281.94,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_63921",
+      "to": "endpoint_54",
+      "distance_km": 11.23487980508393,
+      "cost": 11234879.81,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_63921",
+      "to": "endpoint_71",
+      "distance_km": 20.51938240258434,
+      "cost": 20519382.4,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_63921",
+      "to": "endpoint_87",
+      "distance_km": 20.687795849403035,
+      "cost": 20687795.85,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_64207",
+      "to": "endpoint_90",
+      "distance_km": 3.1422206005824287,
+      "cost": 3142220.6,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_64207",
+      "to": "endpoint_10",
+      "distance_km": 20.75089493897728,
+      "cost": 20750894.94,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_64207",
+      "to": "endpoint_59",
+      "distance_km": 24.16053822662561,
+      "cost": 24160538.23,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_65069",
+      "to": "endpoint_36",
+      "distance_km": 11.075730268089591,
+      "cost": 11075730.27,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_65069",
+      "to": "endpoint_77",
+      "distance_km": 12.976744786791713,
+      "cost": 12976744.79,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_65069",
+      "to": "endpoint_29",
+      "distance_km": 17.025741958664145,
+      "cost": 17025741.96,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_66131",
+      "to": "endpoint_29",
+      "distance_km": 8.015104254704505,
+      "cost": 8015104.25,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_66131",
+      "to": "endpoint_11",
+      "distance_km": 17.117352045972435,
+      "cost": 17117352.05,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_66131",
+      "to": "endpoint_18",
+      "distance_km": 18.205579520165333,
+      "cost": 18205579.52,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_67060",
+      "to": "endpoint_72",
+      "distance_km": 6.8163173406447095,
+      "cost": 6816317.34,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_67060",
+      "to": "endpoint_75",
+      "distance_km": 13.635016355067817,
+      "cost": 13635016.36,
+      "type": "proposed"
+    },
+    {
+      "from": "plant_67060",
+      "to": "endpoint_2",
+      "distance_km": 13.731647408279123,
+      "cost": 13731647.41,
+      "type": "proposed"
+    },
+    {
+      "from": "datacenter_203432103",
+      "to": "endpoint_61",
+      "distance_km": 4.404353314308534,
+      "cost": 4404353.31,
+      "type": "proposed"
+    },
+    {
+      "from": "datacenter_203432103",
+      "to": "endpoint_64",
+      "distance_km": 6.304137330325866,
+      "cost": 6304137.33,
+      "type": "proposed"
+    },
+    {
+      "from": "datacenter_203432103",
+      "to": "endpoint_69",
+      "distance_km": 6.370554070211445,
+      "cost": 6370554.07,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000100",
+      "to": "endpoint_61",
+      "distance_km": 2.153216363859072,
+      "cost": 2153216.36,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000100",
+      "to": "endpoint_64",
+      "distance_km": 3.5653167516750344,
+      "cost": 3565316.75,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000100",
+      "to": "endpoint_69",
+      "distance_km": 3.6338875569031512,
+      "cost": 3633887.56,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000201",
+      "to": "endpoint_61",
+      "distance_km": 3.9501847554916028,
+      "cost": 3950184.76,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000201",
+      "to": "endpoint_64",
+      "distance_km": 5.0407353781068736,
+      "cost": 5040735.38,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000201",
+      "to": "endpoint_69",
+      "distance_km": 5.104866930082323,
+      "cost": 5104866.93,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000202",
+      "to": "endpoint_61",
+      "distance_km": 2.941236244576444,
+      "cost": 2941236.24,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000202",
+      "to": "endpoint_64",
+      "distance_km": 4.928280106340616,
+      "cost": 4928280.11,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000202",
+      "to": "endpoint_69",
+      "distance_km": 4.996372862272258,
+      "cost": 4996372.86,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000301",
+      "to": "endpoint_61",
+      "distance_km": 1.1731523919703417,
+      "cost": 1173152.39,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000301",
+      "to": "endpoint_64",
+      "distance_km": 4.164334036551635,
+      "cost": 4164334.04,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000301",
+      "to": "endpoint_69",
+      "distance_km": 4.231357941761544,
+      "cost": 4231357.94,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000302",
+      "to": "endpoint_61",
+      "distance_km": 2.2776357091100548,
+      "cost": 2277635.71,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000302",
+      "to": "endpoint_64",
+      "distance_km": 5.304422209715091,
+      "cost": 5304422.21,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000302",
+      "to": "endpoint_69",
+      "distance_km": 5.372775753084585,
+      "cost": 5372775.75,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000401",
+      "to": "endpoint_61",
+      "distance_km": 1.922421728024825,
+      "cost": 1922421.73,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000401",
+      "to": "endpoint_64",
+      "distance_km": 2.1035129156152172,
+      "cost": 2103512.92,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000401",
+      "to": "endpoint_69",
+      "distance_km": 2.1607660096148678,
+      "cost": 2160766.01,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000402",
+      "to": "endpoint_61",
+      "distance_km": 1.4583245451060194,
+      "cost": 1458324.55,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000402",
+      "to": "endpoint_64",
+      "distance_km": 3.3181430310834163,
+      "cost": 3318143.03,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000402",
+      "to": "endpoint_69",
+      "distance_km": 3.3632851847043477,
+      "cost": 3363285.18,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000501",
+      "to": "endpoint_69",
+      "distance_km": 2.8423233790073037,
+      "cost": 2842323.38,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000501",
+      "to": "endpoint_64",
+      "distance_km": 2.8652426416867076,
+      "cost": 2865242.64,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000501",
+      "to": "endpoint_70",
+      "distance_km": 4.017742687489819,
+      "cost": 4017742.69,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000502",
+      "to": "endpoint_70",
+      "distance_km": 1.9401138296416065,
+      "cost": 1940113.83,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000502",
+      "to": "endpoint_61",
+      "distance_km": 4.752620298119649,
+      "cost": 4752620.3,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000502",
+      "to": "endpoint_69",
+      "distance_km": 4.910885302364936,
+      "cost": 4910885.3,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000601",
+      "to": "endpoint_64",
+      "distance_km": 2.08124641411873,
+      "cost": 2081246.41,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000601",
+      "to": "endpoint_69",
+      "distance_km": 2.1492163133693722,
+      "cost": 2149216.31,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000601",
+      "to": "endpoint_61",
+      "distance_km": 2.6758598371152376,
+      "cost": 2675859.84,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000602",
+      "to": "endpoint_64",
+      "distance_km": 2.733817432207892,
+      "cost": 2733817.43,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000602",
+      "to": "endpoint_69",
+      "distance_km": 2.790921907522168,
+      "cost": 2790921.91,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000602",
+      "to": "endpoint_68",
+      "distance_km": 3.6609802175968484,
+      "cost": 3660980.22,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000700",
+      "to": "endpoint_68",
+      "distance_km": 4.5465359941673205,
+      "cost": 4546535.99,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000700",
+      "to": "endpoint_64",
+      "distance_km": 7.245339883087721,
+      "cost": 7245339.88,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000700",
+      "to": "endpoint_69",
+      "distance_km": 7.2697685922386945,
+      "cost": 7269768.59,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000801",
+      "to": "endpoint_68",
+      "distance_km": 2.5968739101082114,
+      "cost": 2596873.91,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000801",
+      "to": "endpoint_64",
+      "distance_km": 4.396224989440102,
+      "cost": 4396224.99,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000801",
+      "to": "endpoint_69",
+      "distance_km": 4.425366141297369,
+      "cost": 4425366.14,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000802",
+      "to": "endpoint_61",
+      "distance_km": 6.571425669499417,
+      "cost": 6571425.67,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000802",
+      "to": "endpoint_68",
+      "distance_km": 7.229350839080205,
+      "cost": 7229350.84,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000802",
+      "to": "endpoint_64",
+      "distance_km": 7.574041825876284,
+      "cost": 7574041.83,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000901",
+      "to": "endpoint_61",
+      "distance_km": 3.350868170191712,
+      "cost": 3350868.17,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000901",
+      "to": "endpoint_64",
+      "distance_km": 6.22343472359114,
+      "cost": 6223434.72,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000901",
+      "to": "endpoint_69",
+      "distance_km": 6.2921158703463025,
+      "cost": 6292115.87,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000903",
+      "to": "endpoint_61",
+      "distance_km": 5.9530493927194374,
+      "cost": 5953049.39,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000903",
+      "to": "endpoint_64",
+      "distance_km": 8.3227353079777,
+      "cost": 8322735.31,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000903",
+      "to": "endpoint_69",
+      "distance_km": 8.389794856268084,
+      "cost": 8389794.86,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000904",
+      "to": "endpoint_61",
+      "distance_km": 5.248942444841953,
+      "cost": 5248942.44,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000904",
+      "to": "endpoint_64",
+      "distance_km": 8.297546001005353,
+      "cost": 8297546.0,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105000904",
+      "to": "endpoint_69",
+      "distance_km": 8.366208332515745,
+      "cost": 8366208.33,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001001",
+      "to": "endpoint_61",
+      "distance_km": 3.563290405600331,
+      "cost": 3563290.41,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001001",
+      "to": "endpoint_60",
+      "distance_km": 6.807401368562328,
+      "cost": 6807401.37,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001001",
+      "to": "endpoint_70",
+      "distance_km": 6.949703014474008,
+      "cost": 6949703.01,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001002",
+      "to": "endpoint_61",
+      "distance_km": 4.91744056005188,
+      "cost": 4917440.56,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001002",
+      "to": "endpoint_60",
+      "distance_km": 6.437749755260785,
+      "cost": 6437749.76,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001002",
+      "to": "endpoint_70",
+      "distance_km": 7.471466536004469,
+      "cost": 7471466.54,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001101",
+      "to": "endpoint_61",
+      "distance_km": 1.0479698792449914,
+      "cost": 1047969.88,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001101",
+      "to": "endpoint_70",
+      "distance_km": 4.588008996375419,
+      "cost": 4588009.0,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001101",
+      "to": "endpoint_64",
+      "distance_km": 5.054681451896581,
+      "cost": 5054681.45,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001102",
+      "to": "endpoint_70",
+      "distance_km": 2.3002681025094653,
+      "cost": 2300268.1,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001102",
+      "to": "endpoint_61",
+      "distance_km": 2.3387675404118533,
+      "cost": 2338767.54,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001102",
+      "to": "endpoint_60",
+      "distance_km": 3.968212854110358,
+      "cost": 3968212.85,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001103",
+      "to": "endpoint_60",
+      "distance_km": 1.2334859258709763,
+      "cost": 1233485.93,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001103",
+      "to": "endpoint_70",
+      "distance_km": 2.4018943941464936,
+      "cost": 2401894.39,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001103",
+      "to": "endpoint_61",
+      "distance_km": 5.279512661894499,
+      "cost": 5279512.66,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001200",
+      "to": "endpoint_70",
+      "distance_km": 8.286627614192728,
+      "cost": 8286627.61,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001200",
+      "to": "endpoint_60",
+      "distance_km": 9.399163127865103,
+      "cost": 9399163.13,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001200",
+      "to": "endpoint_73",
+      "distance_km": 11.497314510849579,
+      "cost": 11497314.51,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001301",
+      "to": "endpoint_68",
+      "distance_km": 7.70009627822296,
+      "cost": 7700096.28,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001301",
+      "to": "endpoint_52",
+      "distance_km": 10.294747473642365,
+      "cost": 10294747.47,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001301",
+      "to": "endpoint_69",
+      "distance_km": 10.718426399196577,
+      "cost": 10718426.4,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001303",
+      "to": "endpoint_68",
+      "distance_km": 4.096165480967858,
+      "cost": 4096165.48,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001303",
+      "to": "endpoint_69",
+      "distance_km": 7.352155294505597,
+      "cost": 7352155.29,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001303",
+      "to": "endpoint_64",
+      "distance_km": 7.387572403602142,
+      "cost": 7387572.4,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001304",
+      "to": "endpoint_68",
+      "distance_km": 6.255013599640879,
+      "cost": 6255013.6,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001304",
+      "to": "endpoint_69",
+      "distance_km": 8.354098217779107,
+      "cost": 8354098.22,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001304",
+      "to": "endpoint_64",
+      "distance_km": 8.410119633842607,
+      "cost": 8410119.63,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001305",
+      "to": "endpoint_68",
+      "distance_km": 1.7010057477973153,
+      "cost": 1701005.75,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001305",
+      "to": "endpoint_69",
+      "distance_km": 3.950975433695447,
+      "cost": 3950975.43,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001305",
+      "to": "endpoint_64",
+      "distance_km": 3.991545500507829,
+      "cost": 3991545.5,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001401",
+      "to": "endpoint_52",
+      "distance_km": 1.3695038694659394,
+      "cost": 1369503.87,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001401",
+      "to": "endpoint_68",
+      "distance_km": 12.031592574204815,
+      "cost": 12031592.57,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001401",
+      "to": "endpoint_64",
+      "distance_km": 15.431108936463362,
+      "cost": 15431108.94,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001403",
+      "to": "endpoint_61",
+      "distance_km": 13.322172305645065,
+      "cost": 13322172.31,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001403",
+      "to": "endpoint_68",
+      "distance_km": 15.282343183162373,
+      "cost": 15282343.18,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001403",
+      "to": "endpoint_64",
+      "distance_km": 15.495898034363082,
+      "cost": 15495898.03,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001404",
+      "to": "endpoint_52",
+      "distance_km": 8.534751935188492,
+      "cost": 8534751.94,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001404",
+      "to": "endpoint_68",
+      "distance_km": 15.456430554222713,
+      "cost": 15456430.55,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001404",
+      "to": "endpoint_64",
+      "distance_km": 17.84965462045739,
+      "cost": 17849654.62,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001501",
+      "to": "endpoint_60",
+      "distance_km": 4.243311667447275,
+      "cost": 4243311.67,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001501",
+      "to": "endpoint_73",
+      "distance_km": 7.70370556955416,
+      "cost": 7703705.57,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001501",
+      "to": "endpoint_70",
+      "distance_km": 7.755083140855258,
+      "cost": 7755083.14,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001502",
+      "to": "endpoint_73",
+      "distance_km": 0.2837807540948781,
+      "cost": 283780.75,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001502",
+      "to": "endpoint_60",
+      "distance_km": 8.64938151640743,
+      "cost": 8649381.52,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001502",
+      "to": "endpoint_70",
+      "distance_km": 11.693566165299423,
+      "cost": 11693566.17,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001600",
+      "to": "endpoint_61",
+      "distance_km": 3.3073551427087646,
+      "cost": 3307355.14,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001600",
+      "to": "endpoint_64",
+      "distance_km": 3.8744902299896875,
+      "cost": 3874490.23,
+      "type": "proposed"
+    },
+    {
+      "from": "community_18105001600",
+      "to": "endpoint_69",
+      "distance_km": 3.9388978736182794,
+      "cost": 3938897.87,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_15",
+      "to": "endpoint_7",
+      "distance_km": 0.3057638539382797,
+      "cost": 305763.85,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_11",
+      "to": "endpoint_18",
+      "distance_km": 1.0997942004276866,
+      "cost": 1099794.2,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_29",
+      "to": "endpoint_36",
+      "distance_km": 25.98451356709652,
+      "cost": 25984513.57,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_9",
+      "to": "endpoint_82",
+      "distance_km": 1.601218853992014,
+      "cost": 1601218.85,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_47",
+      "to": "endpoint_43",
+      "distance_km": 8.275299263455125,
+      "cost": 8275299.26,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_55",
+      "to": "endpoint_57",
+      "distance_km": 2.3203416609957297,
+      "cost": 2320341.66,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_15",
+      "to": "endpoint_85",
+      "distance_km": 1.3702987140550125,
+      "cost": 1370298.71,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_5",
+      "to": "endpoint_72",
+      "distance_km": 30.569074807863462,
+      "cost": 30569074.81,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_7",
+      "to": "endpoint_77",
+      "distance_km": 97.81209880649995,
+      "cost": 97812098.81,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_7",
+      "to": "endpoint_82",
+      "distance_km": 3.3101706688118444,
+      "cost": 3310170.67,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_7",
+      "to": "endpoint_43",
+      "distance_km": 20.21725809646505,
+      "cost": 20217258.1,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_6",
+      "to": "endpoint_57",
+      "distance_km": 4.049949039624155,
+      "cost": 4049949.04,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_7",
+      "to": "endpoint_85",
+      "distance_km": 1.261341121589654,
+      "cost": 1261341.12,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_18",
+      "to": "endpoint_36",
+      "distance_km": 36.954517912321975,
+      "cost": 36954517.91,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_72",
+      "to": "endpoint_82",
+      "distance_km": 28.08215030566099,
+      "cost": 28082150.31,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_19",
+      "to": "endpoint_44",
+      "distance_km": 31.08936300998598,
+      "cost": 31089363.01,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_72",
+      "to": "endpoint_57",
+      "distance_km": 30.878063594077375,
+      "cost": 30878063.59,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_19",
+      "to": "endpoint_76",
+      "distance_km": 10.579606941104856,
+      "cost": 10579606.94,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_77",
+      "to": "endpoint_86",
+      "distance_km": 66.01352628737466,
+      "cost": 66013526.29,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_77",
+      "to": "endpoint_44",
+      "distance_km": 66.17383806797464,
+      "cost": 66173838.07,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_77",
+      "to": "endpoint_57",
+      "distance_km": 106.17975187049153,
+      "cost": 106179751.87,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_77",
+      "to": "endpoint_76",
+      "distance_km": 68.72587226486111,
+      "cost": 68725872.26,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_86",
+      "to": "endpoint_44",
+      "distance_km": 0.21946029615419288,
+      "cost": 219460.3,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_82",
+      "to": "endpoint_57",
+      "distance_km": 7.614307813724455,
+      "cost": 7614307.81,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_82",
+      "to": "endpoint_85",
+      "distance_km": 4.541440225227493,
+      "cost": 4541440.23,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_43",
+      "to": "endpoint_57",
+      "distance_km": 28.955155283075115,
+      "cost": 28955155.28,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_43",
+      "to": "endpoint_66",
+      "distance_km": 16.15282936838977,
+      "cost": 16152829.37,
+      "type": "proposed"
+    },
+    {
+      "from": "endpoint_57",
+      "to": "endpoint_85",
+      "distance_km": 9.737619880370863,
+      "cost": 9737619.88,
+      "type": "proposed"
+    }
+  ],
+  "cost_per_km": 1000000,
+  "study_radius_km": 75
+}
