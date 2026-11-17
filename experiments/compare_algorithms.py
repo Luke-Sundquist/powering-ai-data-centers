@@ -54,6 +54,7 @@ def main():
     print("Edges:", len(prim_edges))
     print(f"Estimated construction cost: ${prim_cost:,.2f}")
     print(f"Runtime: {prim_runtime:.6f} seconds")
+    report_reliability(graph, prim_edges, terminals)
     print()
 
     # kruskal
