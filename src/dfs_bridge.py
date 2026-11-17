@@ -10,7 +10,7 @@ def _edges_from_graph(graph):
 
 def find_bridges(graph):
    """Returns every bridge in an undirected graph as a list of (u,v,weight)"""
-    edges = _edges_from_graph(graph)
+    edges = edges_from_graph(graph)
 
     # adjacency by edge id, so parallel edges stay distinct
     adj = {u: [] for u in graph}
@@ -58,4 +58,5 @@ def is_two_edge_connected(graph):
                 seen.add(v); stack.append(v)
 
     return len(seen) == len(graph) and not find_bridges(graph)
+
 
