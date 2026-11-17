@@ -5,6 +5,8 @@ PROJECT_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_DIR))
 from src.graph_io import load_graph
 from src.prim import prim
+from src.kruskal import kruskal
+from src.steiner import steiner_tree
 from src.dfs_bridge import find_bridges
 from src.greedy_augment import edges_to_graph, greedy_augment, survives_single_failures
 
@@ -57,9 +59,30 @@ def main():
     report_reliability(graph, prim_edges, terminals)
     print()
 
-    # kruskal
+    # run kruskals algorithm on graph
+    start_time = perf_counter()
+    kruskal_edges = kruskal(graph)
+    kruskal_runtime = perf_counter() - start_time
+    kruskal_cost = sum(weight for _, _, weight in kruskal_edges)
 
-    # steiner
+    print("Kruskal")
+    print("Edges:", len(kruskal_edges))
+    print(f"Estimated construction cost: ${kruskal_cost:,.2f}")
+    print(f"Runtime: {kruskal_runtime:.6f} seconds")
+    report_reliability(graph, kruskal_edges, terminals)
+    print()
+
+    # run steiner approximation for required terminals
+    start_time = perf_counter()
+    steiner_edges, steiner_cost = steiner_tree(graph, terminals)
+    steiner_runtime = perf_counter() - start_time
+
+    print("Steiner (KMB approximation)")
+    print("Edges:", len(steiner_edges))
+    print(f"Estimated construction cost: ${steiner_cost:,.2f}")
+    print(f"Runtime: {steiner_runtime:.6f} seconds")
+    report_reliability(graph, steiner_edges, terminals)
+    print()
 
 if __name__ == "__main__":
     main()
