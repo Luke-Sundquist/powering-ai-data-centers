@@ -10,7 +10,8 @@ from src.steiner import steiner_tree
 from src.dfs_bridge import find_bridges
 from src.greedy_augment import edges_to_graph, greedy_augment, survives_single_failures
 
-def(money(amount): return "$" + format(amount, ",.2f")
+def(money(amount): 
+  return "$" + format(amount, ",.2f")
 
 #make network reliable with greedy augmentation and print results#
 def report_reliability(name, graph, edges, terminals):
@@ -19,7 +20,7 @@ def report_reliability(name, graph, edges, terminals):
   print("Edges:", len(edges))
   print("Construction cost:", money(cost))
   print("Bridges (single points of failure):", len(find_bridges(edges_to_graph(edges))))
-  start_time = perf_counter = perf_counter()
+  start_time =  perf_counter()
   result = greedy_augment(graph, edges, terminals)
   runtime = perf_counter()-start_time
 
