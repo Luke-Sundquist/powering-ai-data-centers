@@ -10,7 +10,7 @@ from src.steiner import steiner_tree
 from src.dfs_bridge import find_bridges
 from src.greedy_augment import edges_to_graph, greedy_augment, survives_single_failures
 
-def(money(amount): 
+def money(amount): 
   return "$" + format(amount, ",.2f")
 
 #make network reliable with greedy augmentation and print results#
