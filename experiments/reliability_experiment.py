@@ -38,7 +38,7 @@ def main():
   #loading graph#
   graph_data = load_graph()
   graph = graph_data["graph"]
-  terminals = graph_data["terminals]
+  terminals = graph_data["terminals"]
 
   start_node = next(node_id for node_id, node in graph_data["nodes"].items() if node["type"] == "data_center")
   print("Total nodes in graph:", len(graph))
