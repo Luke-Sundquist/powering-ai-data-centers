@@ -1,4 +1,6 @@
 # Powering AI Data Centers
+<img width="3200" height="2440" alt="experiment2_visual" src="https://github.com/user-attachments/assets/fe9e5086-d90c-462b-81fc-506a9d2205ff" />
+<img width="3200" height="2440" alt="experiment1_visual" src="https://github.com/user-attachments/assets/639995d6-4f2b-4182-a649-3a3f89de928c" />
 
 CSCI-B405-FA26 course project.
 
