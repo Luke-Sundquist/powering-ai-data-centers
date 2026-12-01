@@ -98,11 +98,32 @@ def _bridges_between(a, b, parent, parent_edge, depth):
     return path
 
 
-def _cheapest_routes(graph, source, in_network, used):
-    """Dijkstra from a network node over unbuilt lines only.
+def _component_map(tree):
+    """Map each bridge-tree piece to a connected-component ID."""
+    comp_of_piece = {}
+    cid = 0
+    for start_piece in tree:
+        if start_piece in comp_of_piece:
+            continue
+        comp_of_piece[start_piece] = cid
+        stack = [start_piece]
+        while stack:
+            p = stack.pop()
+            for q, _ in tree[p]:
+                if q not in comp_of_piece:
+                    comp_of_piece[q] = cid
+                    stack.append(q)
+        cid += 1
+    return comp_of_piece
 
-    Stops at the first network node on each branch, so every route found
-    goes s -> (outside nodes) -> t. Returns {t: (cost, [edges on route])}.
+
+def _cheapest_routes(graph, source, same_comp_nodes, used):
+    """Dijkstra from a network node over unbuilt lines (or other-component lines).
+
+    Stops at the first node in the same network component on each branch, so
+    every route protects bridges inside that component without getting blocked
+    by unrelated zero-terminal existing-line islands.
+    Returns {t: (cost, [unbuilt edges on route])}.
     """
     dist = {source: 0}
     prev = {}
@@ -114,18 +135,20 @@ def _cheapest_routes(graph, source, in_network, used):
         d, _, u = heapq.heappop(queue)
         if d != dist[u]:
             continue
-        if u != source and u in in_network:
+        if u != source and u in same_comp_nodes:
             route, cur = [], u
             while cur != source:
                 p, w = prev[cur]
-                route.append((p, cur, w))
+                if frozenset((p, cur)) not in used:
+                    route.append((p, cur, w))
                 cur = p
             found[u] = (d, route)
-            continue  # don't pass through another network node
+            continue  # don't pass through another node in the same component
         for v, w in graph[u]:
-            if frozenset((u, v)) in used:
+            ek = frozenset((u, v))
+            if ek in used and u in same_comp_nodes and v in same_comp_nodes:
                 continue
-            nd = d + w
+            nd = d + (0 if ek in used else w)
             if nd < dist.get(v, math.inf):
                 dist[v] = nd
                 prev[v] = (u, w)
@@ -143,6 +166,7 @@ def greedy_augment(graph, network_edges, terminals, max_rounds=None):
     while max_rounds is None or len(rounds) < max_rounds:
         bridges = find_bridges(network)
         piece_of, tree = _bridge_tree(network, bridges)
+        comp_of_piece = _component_map(tree)
 
         piece_terminals = {}
         for t in terminals:
@@ -153,10 +177,14 @@ def greedy_augment(graph, network_edges, terminals, max_rounds=None):
         if not critical:
             break
 
+        comp_nodes = {}
+        for node, pid in piece_of.items():
+            comp_nodes.setdefault(comp_of_piece[pid], set()).add(node)
+
         best = None  # (score, -protected, cost, route)
-        in_network = set(network)
         for s in network:
-            for t, (cost, route) in _cheapest_routes(graph, s, in_network, used).items():
+            same_comp_nodes = comp_nodes[comp_of_piece[piece_of[s]]]
+            for t, (cost, route) in _cheapest_routes(graph, s, same_comp_nodes, used).items():
                 path = _bridges_between(piece_of[s], piece_of[t], parent, parent_edge, depth)
                 if not path:
                     continue
