@@ -15,12 +15,11 @@ This is a simplified graph model. Connectivity alone does not guarantee that a r
 | Name | IU Email | IU GitHub Username | Role |
 | --- | --- | --- | --- |
 | Patrick Taylor | patrtayl@iu.edu | patrtayl | Project Manager (PM): coordinate the team, timeline, and submission |
-| Shiva Saravanan | shisara@iu.edu | shisara | Implements Kruskal's/Prim's algorithms and BFS/DFS traversal for connectivity checks |
+| Shiva Saravanan | shisara@iu.edu | shisara | Implements Kruskal's/Prim's algorithms |
 | Tunak Nayak | tunayak@iu.edu | tunayak | Data Representation and Graphing|
-| Luke Sundquist | lsundqui@iu.edu | lsundqui | Visual Designer: Create visual tools to go along with our data |
+| Luke Sundquist | lsundqui@iu.edu | lsundqui | Implement DFS bridge detection and greedy augmentation for reliability checks |
 | Ethan Deatrick:  | ethdeatr@iu.edu | ethdeatr | Testing and evaluation |
 
-Replace each TBD after the team confirms the information.
 
 ## Planned Approach
 
@@ -43,9 +42,7 @@ The course project description identifies these starting sources:
 - Data-center locations: [IM3 Open Source Data Center Atlas (v2026.02.09)](https://doi.org/10.57931/3017294) from Pacific Northwest National Laboratory, built from OpenStreetMap and filtered to Indiana ([interactive map](https://immm-sfa.github.io/datacenter-atlas/)). File: [`im3_open_source_data_center_atlas_v2026.02.09.csv`](data/im3_open_source_data_center_atlas_v2026.02.09.csv). 
 - Small generated graphs for correctness tests and controlled benchmarks.
 
-**Access and preparation status:** TBD — verify downloads, fields, data quality, and any access requirements. Document how records become graph vertices and edges, how construction costs are assigned, and how duplicate or missing records are handled. Historical line costs will require assumptions before they can be used as estimates for new connections.
-
-Keep small test inputs in this repository. For large datasets, provide download or preparation instructions in `data/` instead of committing the full files.
+**Access and preparation status:** **Access and preparation status:** Complete. All source files are in `data/`. Power plants, communities, and the IU data center become required vertices, and transmission-line endpoints become optional vertices. Existing lines are edges with $0 cost. Candidate new lines link each required location to its 3 nearest endpoints and join the 8 disconnected grid pieces, for 241 candidates in total. Candidate costs assume $1,000,000 per km of straight-line (Haversine) distance. Duplicate lines between the same endpoints are removed.
 
 ## Repository Structure
 
@@ -63,19 +60,18 @@ powering-ai-data-centers/
 
 Implementation is in development. Run instructions will be added when executable code is available.
 
-- **Language and version:** TBD
-- **Dependencies and installation:** TBD
-- **Data preparation command:** TBD
-- **Program command:** TBD
-- **Test command:** TBD
-- **Benchmark command:** TBD
+- **Language and version:** Python 3.11
+- **Dependencies and installation:** pip install matplotlib pytest pandas
+- **Data preparation command:** python src/graph_builder.py
+- **Program command:** python experiments/compare_algorithms.py
+- **Test command:** python -m pytest tests
+- **Benchmark command:** python experiments/reliablity_experiment.py and python experiments/generate_visuals.py
 
 ## Team Workflow
 
 - Each member commits from their own IU GitHub account.
 - Each member must make at least one commit by **October 28, 2026**.
 - Record meeting decisions and assigned tasks in the report folder.
-- Keep setup instructions updated as code and dependencies are added.
 
 ## Starting References
 
@@ -85,4 +81,4 @@ Implementation is in development. Run instructions will be added when executable
 
 ## Status
 
-Project selected on Inscribe; repository folders and current team access have been set up. The team is recruiting a fifth member and preparing the proposal. Algorithms, data preparation, and experiments are planned work.
+Complete. All algorithms (Prim, Kruskal, Dijkstra, Steiner tree, DFS bridge detection, greedy augmentation) are implemented and tested, and both experiments are finished. See Results above.
